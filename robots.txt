@@ -1,4 +1,4 @@
-# robots.txt for https://bluebonnetplayguard.com
+# robots.txt for https://playguardpros.com
 # Allows search engines and AI search/assistant crawlers, and points them to the sitemap.
 
 User-agent: *
@@ -41,4 +41,4 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-Sitemap: https://bluebonnetplayguard.com/sitemap.xml
+Sitemap: https://playguardpros.com/sitemap.xml
