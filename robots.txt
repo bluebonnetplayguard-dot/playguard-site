@@ -1,0 +1,44 @@
+# robots.txt for https://playguardpros.com
+# Allows search engines and AI search/assistant crawlers, and points them to the sitemap.
+
+User-agent: *
+Allow: /
+
+# AI search and assistant crawlers (named so there is no doubt they are welcome)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://playguardpros.com/sitemap.xml
