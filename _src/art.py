@@ -196,7 +196,7 @@ def diagram_svg():
     a('<text x="70" y="294" fill="#9fb3ff" font-family="Archivo,sans-serif" font-weight="800" font-size="12" letter-spacing="1">SWING ZONE</text>')
     a('<text x="34" y="548" fill="#7ee0a8" font-family="Archivo,sans-serif" font-weight="800" font-size="12" letter-spacing="1">ACCESSIBLE ROUTE</text>')
     a('</g>')
-    hot = [("surfacing", 1, 200, 392), ("usezone", 2, 670, 270), ("swing", 3, 130, 250), ("footing", 4, 430, 470),
+    hot = [("surfacing", 1, 560, 392), ("usezone", 2, 670, 270), ("swing", 3, 130, 250), ("footing", 4, 430, 470),
            ("drain", 5, 760, 445), ("fallheight", 6, 645, 210), ("slide", 7, 790, 360), ("hardware", 8, 480, 200), ("access", 9, 260, 520)]
     for key, n, x, y in hot:
         a(f'<g class="hot" data-key="{key}" tabindex="0" role="button" aria-pressed="false" aria-label="{n}. {DIAGRAM[key]["title"]}" transform="translate({x} {y})">'

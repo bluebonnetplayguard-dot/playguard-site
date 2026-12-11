@@ -12,7 +12,7 @@ import content_services, content_areas, content_main, content_more
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, ".."))
-VER = "20261211"
+VER = "20261211b"
 
 NAV = [
  ("Playgrounds", "m-play", [("/services/playground-installation/", "slide", "Playground installation", "Commercial and residential"),
