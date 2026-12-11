@@ -5,9 +5,9 @@
   "owner_name": "Brennan Brooks",
   "tagline": "Safety. Confidence. Trust.",
   "founded": "2026-01-13",
-  "phone_display": "337-287-7543",
-  "phone_e164": "+13372877543",
-  "email": "brennan@bluebonnetconstructiongroup.com",
+  "phone_display": "346-291-7280",
+  "phone_e164": "+13462917280",
+  "email": "info@texasplaygroundsafety.com",
   "street": "410 Chestnut Business Park Dr",
   "suite": "Unit A",
   "city": "Tomball",
@@ -28,5 +28,8 @@
   "form_endpoint": "",
   "_form_note": "Leave form_endpoint empty to have forms open the visitor's email with the request filled in. To receive submissions directly, paste a form service URL here (for example a Zapier Catch Hook or Formspree URL) and rebuild.",
   "ga4_id": "",
-  "_ga4_note": "Optional Google Analytics 4 measurement ID (G-XXXXXXX). Leave empty for no analytics."
+  "_ga4_note": "Optional Google Analytics 4 measurement ID (G-XXXXXXX). Leave empty for no analytics.",
+  "email_sales": "sales@texasplaygroundsafety.com",
+  "email_inspections": "inspections@texasplaygroundsafety.com",
+  "payment_url": "https://square.link/u/bCu9umM4"
 }

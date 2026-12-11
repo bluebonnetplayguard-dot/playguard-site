@@ -228,6 +228,28 @@ def quote():
                 h1="Request a quote", lead="Five quick steps. Tell us what it is, where it goes and how to reach you.", art="build",
                 crumbs=[("/", "Home"), ("/instant-quote/", "Quote")], body=body, group="quote", hero_cta=None)
 
+def payments():
+    pay = CFG.get("payment_url", "")
+    sales, insp = CFG.get("email_sales", EMAIL), CFG.get("email_inspections", EMAIL)
+    paybtn = f'<p><a class="btn" href="{esc(pay)}" rel="noopener">Make a Secure Payment{icon("arrow")}</a></p>' if pay else ""
+    body = f"""<section class="sec"><div class="wrap split"><div class="prose" data-reveal="left">
+<h2>Pay an invoice, deposit or balance</h2>
+<p>Payments go through Square's secure checkout. You enter your card on Square's page, so card numbers never pass through or stay on this website.</p>
+{paybtn}
+<p class="small">Have your invoice, estimate or quote number ready, and pay the exact amount shown on it. Put that number and your name in the payment note so we can match it.</p>
+<h2>What you can pay here</h2>{checks(["Outstanding invoices","Approved project deposits and remaining balances","Playground installation","Residential equipment assembly","Playground safety inspections","Commercial projects","Equipment purchases, replacement parts and accessories"])}
+<h2>Equipment, parts and shipping</h2>
+<p>Before you pay for equipment, parts or accessories, we confirm the item total, shipping and any sales tax that applies to your delivery address in writing. Please don't pay an estimated amount.</p>
+<p><b>Freight Shipping Quote Required — Contact Us for Accurate Delivery Pricing.</b> Most playground systems ship by freight, so we quote delivery for each order.</p></div>
+<div data-reveal="right"><div class="box navy" style="padding:24px;border-radius:12px"><h3>Questions about a payment?</h3>
+<p><a class="phone" href="tel:{TEL}">{TELD}</a></p>
+<p class="small">General: <a href="mailto:{EMAIL}">{EMAIL}</a><br>Equipment sales and installation: <a href="mailto:{sales}">{sales}</a><br>Inspections: <a href="mailto:{insp}">{insp}</a></p>
+<p class="small">{CFG['hours_text']}</p></div></div></div></section>"""
+    return dict(path="/payments/", title="Make a Secure Payment | Bluebonnet PlayGuard",
+                desc="Pay a Bluebonnet PlayGuard invoice, deposit or balance online through Square's secure checkout. Installation, assembly, inspections, commercial projects and equipment.",
+                h1="Make a secure payment", lead="Invoices, deposits and balances, paid through Square's secure checkout.",
+                art="build", crumbs=[("/", "Home"), ("/payments/", "Make a payment")], body=body, group="about")
+
 def privacy():
     body = section(f"""<div class="prose"><h2>What we collect</h2><p>Only what you send us: your name, contact details and the information you put in a form, email or call. Forms on this site open your own email program, so your request travels by your email, not through a website database{" or through our form service" if CFG.get("form_endpoint") else ""}.</p>
 <h2>How we use it</h2><p>To answer your request, quote and schedule work, and keep records of jobs we perform. We don't sell your information.</p>

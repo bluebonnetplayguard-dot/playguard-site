@@ -12,7 +12,7 @@ import content_services, content_areas, content_main, content_more
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, ".."))
-VER = "20261211c"
+VER = "20261211d"
 
 NAV = [
  ("Playgrounds", "m-play", [("/services/playground-installation/", "slide", "Playground installation", "Commercial and residential"),
@@ -42,6 +42,7 @@ NAV = [
     ("/service-areas/louisiana/sulphur/", "pin", "Sulphur, LA", "Calcasieu Parish")]),
  ("Resources", "/resources/", None),
  ("About", "/about/", None),
+ ("Pay", "/payments/", None),
 ]
 
 def header(path):
@@ -82,7 +83,7 @@ def footer():
 {f'<p><a href="{CFG["facebook_url"]}" rel="noopener">Facebook</a></p>' if CFG.get("facebook_url") else ""}</div>
 {col("Playgrounds", [("/services/playground-installation/","Playground installation"),("/services/playground-inspections/","Safety inspections"),("/services/hic-impact-testing/","HIC impact testing"),("/services/playground-surfacing/","Surfacing"),("/services/playground-repairs/","Repairs and removal"),("/services/expert-witness/","Litigation support"),("/commercial/","Commercial and contractors")])}
 {col("Assembly", [("/services/playset-assembly/","Playsets and swing sets"),("/services/gazebo-assembly/","Gazebos and pergolas"),("/services/shed-assembly/","Sheds"),("/services/basketball-goal-installation/","Basketball goals"),("/services/trampoline-assembly/","Trampolines"),("/services/fitness-equipment-assembly/","Fitness equipment"),("/services/furniture-assembly/","Furniture")])}
-{col("Company", [("/about/","About"),("/credentials/","Credentials"),("/projects/","Project gallery"),("/service-areas/","Service areas"),("/resources/","Resources"),("/partners/","Partnerships"),("/contact/","Contact"),("/instant-quote/","Request a quote")])}
+{col("Company", [("/about/","About"),("/credentials/","Credentials"),("/projects/","Project gallery"),("/service-areas/","Service areas"),("/resources/","Resources"),("/partners/","Partnerships"),("/contact/","Contact"),("/instant-quote/","Request a quote"),("/payments/","Make a payment")])}
 </div><div class="foot-bottom"><span>© 2026 {NAME}. Independent installer: not affiliated with any retailer or manufacturer named on this site unless stated.</span><span><a href="/privacy/">Privacy and accessibility</a> · <a href="/sitemap.xml">Sitemap</a></span></div></div></footer>
 <div class="mobile-cta"><a class="btn btn-navy" href="tel:{TEL}">{icon("phone")}Call</a><a class="btn" href="/instant-quote/">Get a quote</a></div>"""
 
@@ -152,7 +153,7 @@ def main():
     pages = ([content_main.home(), content_main.services_hub(), content_main.commercial(), content_main.capabilities(), content_main.partners(), content_main.retailer()]
              + content_services.PAGES + content_areas.AREA_PAGES
              + [content_more.resources_hub()] + content_more.ARTICLES
-             + [content_more.standards_faq(), content_more.about(), content_more.credentials(), content_more.projects(), content_more.contact(), content_more.quote(), content_more.privacy(), content_more.notfound()])
+             + [content_more.standards_faq(), content_more.about(), content_more.credentials(), content_more.projects(), content_more.contact(), content_more.quote(), content_more.payments(), content_more.privacy(), content_more.notfound()])
     # clean previous build output (keep source, git and media)
     keep = {".git", ".gitattributes", "_src", "CNAME", "assets", ".nojekyll", "README.md"}
     for n in os.listdir(OUT):

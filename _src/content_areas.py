@@ -137,7 +137,7 @@ city("lumberton", "TX", "Lumberton", ["Silsbee"], "Installation and playground s
 
 city("lake-charles", "LA", "Lake Charles", [], "Installation and playground safety in Lake Charles, Louisiana",
  "Playground installation, CPSI safety inspections, surface testing and equipment assembly in Lake Charles and across Calcasieu Parish.",
- "<p>Lake Charles is the hub of Southwest Louisiana and the Calcasieu Parish seat. We install and inspect playgrounds for schools, churches, daycares, apartment communities and recreation districts, and assemble playsets, gazebos, sheds, basketball goals, trampolines and fitness equipment for homeowners.</p><p>Our business phone is a 337 number, so Lake Charles customers can call us like a local business: <a href='tel:+13372877543'>337-287-7543</a>.</p>",
+ "<p>Lake Charles is the hub of Southwest Louisiana and the Calcasieu Parish seat. We install and inspect playgrounds for schools, churches, daycares, apartment communities and recreation districts, and assemble playsets, gazebos, sheds, basketball goals, trampolines and fitness equipment for homeowners.</p>",
  f"<p>{LAURA} Rebuilding after those storms is still going on in places (HUD, 2023), and many playgrounds and backyard structures were replaced. We plan every outdoor install for hurricane wind: anchoring to the manufacturer's specifications, and a post-storm inspection when a big one comes through.</p><p>Louisiana's own DOTD is building a new I-10 Calcasieu River Bridge, so allow extra time when we schedule across the river.</p>",
  [("Do you install playsets in Lake Charles?", "Yes. Backyard playsets and swing sets from any store, assembled, anchored and checked by a Certified Playground Safety Inspector."),
   ("Can you inspect playgrounds for a Louisiana daycare or school?", "Yes. We inspect to the CPSC Handbook and ASTM F1487 and can test surfacing to ASTM F1292. Louisiana child-care licensing has its own outdoor play rules; your licensing consultant has the final word on what applies."),
@@ -203,7 +203,7 @@ AREA_PAGES.append(hub("/service-areas/", "Service Area: Greater Houston, Southea
 <p class="small muted" style="margin-top:20px">We have one office, in Tomball, Texas. We don't have local offices in the communities listed; we travel to them.</p>"""),
  [("Do you charge for travel?", "Some locations carry a trip charge, and it's always shown on your quote before you book. Commercial projects are quoted with mobilization included."),
   ("Do you work outside these areas?", "For commercial installs, inspection programs, impact testing and litigation support, sometimes. Call and we'll tell you honestly."),
-  ("Why a 337 phone number?", "337 is the Southwest Louisiana area code. It's our main business line for all areas.")],
+  ],
  None))
 
 AREA_PAGES.append(hub("/service-areas/southeast-texas/", "Southeast Texas Playground Installation, Inspections & Assembly | Golden Triangle",
