@@ -177,6 +177,7 @@
     prev.addEventListener("click",function(){go(cur-1)});
     var zp=new URLSearchParams(w.location.search).get("zip"); if(zp&&wz.zip)wz.zip.value=zp;
     var cat=new URLSearchParams(w.location.search).get("service"); if(cat){var r=wz.querySelector('input[name="Category"][value="'+cat+'"]');if(r)r.checked=true}
+    ["Brand","Model"].forEach(function(k){var v=new URLSearchParams(w.location.search).get(k.toLowerCase());if(v&&wz[k])wz[k].value=v.slice(0,120)});
     go(0);
   }
 })();

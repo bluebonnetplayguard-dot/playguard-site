@@ -1,0 +1,5043 @@
+{
+ "generated": "2026-12-11",
+ "version": 1,
+ "note": "Canonical equipment registry for playguardpros.com. Install prices here are DRAFTS until the owner approves them.",
+ "owner_price": {
+  "id": "price-bb-inground-44-50",
+  "service": "In-ground basketball goal installation, 44-50 in backboard",
+  "price": 565,
+  "includes": [
+   "utility locate request (Texas 811)",
+   "excavation",
+   "concrete",
+   "dedicated foundation for the anchor",
+   "leveling",
+   "assembly",
+   "return visit after the concrete cures"
+  ],
+  "conditions": "standard conditions; quoted after a model check if rock, roots, slope, existing concrete or limited access",
+  "status": "owner's preliminary price, not yet approved for publication",
+  "source": "S-OWNER"
+ },
+ "sources": {
+  "S-GR-INSTALL": {
+   "title": "Goalrilla: Basketball Hoop Installation",
+   "url": "https://www.goalrilla.com/installation",
+   "type": "manufacturer",
+   "checked": "2026-12-11"
+  },
+  "S-GR-HIRE": {
+   "title": "Goalrilla: Installation, hire someone",
+   "url": "https://goalrilla.com/pages/installation-hire-someone",
+   "type": "manufacturer",
+   "checked": "2026-12-11"
+  },
+  "S-GR-ANCHORS": {
+   "title": "Goalrilla: Basketball Hoop Anchor Kit Systems",
+   "url": "https://goalrilla.com/collections/basketball-hoop-anchor-systems",
+   "type": "manufacturer",
+   "checked": "2026-12-11"
+  },
+  "S-ESC-FAQ": {
+   "title": "Escalade Sports customer service FAQ",
+   "url": "https://escalade-customer-service.netlify.app/faq",
+   "type": "manufacturer",
+   "checked": "2026-12-11"
+  },
+  "S-GL-MANUAL": {
+   "title": "Goaliath Ignite owner's manual (manuals.online copy)",
+   "url": "https://manuals.online/goliath/sport-and-outdoor/ignite-b2256ef/user-manual/zt9e",
+   "type": "manual",
+   "checked": "2026-12-11"
+  },
+  "S-SB-ANCHOR": {
+   "title": "Silverback 7 in anchor kit listing (Walmart)",
+   "url": "https://www.walmart.com/ip/44606879",
+   "type": "retailer",
+   "checked": "2026-12-11"
+  },
+  "S-LT-BLOG": {
+   "title": "Lifetime: In-ground basketball assembly",
+   "url": "https://www.lifetime.com/blog/post/in-ground-basketball-assembly",
+   "type": "manufacturer",
+   "checked": "2026-12-11"
+  },
+  "S-SP-M886717": {
+   "title": "Spalding in-ground manual M886717",
+   "url": "https://cdn.spalding.com/manuals/M886717.pdf",
+   "type": "manual",
+   "checked": "2026-12-11"
+  },
+  "S-FT-VECTOR": {
+   "title": "First Team Vector Series assembly instructions",
+   "url": "https://cdn.shopify.com/s/files/1/2972/0242/files/vector-assembly.pdf",
+   "type": "manual",
+   "checked": "2026-12-11"
+  },
+  "S-GS-SIG": {
+   "title": "Goalsetter Contender/Champion Signature Series instructions (ManualMachine copy)",
+   "url": "https://manualmachine.com/goalsettersystems/contendersignatureseries/21382336-installation-and-owners-instructions",
+   "type": "manual",
+   "checked": "2026-12-11"
+  },
+  "S-BISON-PR": {
+   "title": "Bison PR-series installation manual (ManualsLib copy)",
+   "url": "https://www.manualslib.com/manual/2953267/Bison-Pr76.html",
+   "type": "manual",
+   "checked": "2026-12-11"
+  },
+  "S-HD-AUGER": {
+   "title": "Home Depot 1-Man Auger rental (M240H)",
+   "url": "https://www.homedepot.com/p/rental/1-Man-Auger-Rental-M240H/316822196",
+   "type": "retailer",
+   "checked": "2026-12-11"
+  },
+  "S-QK-80": {
+   "title": "Quikrete 80 lb Concrete Mix 110180 (Home Depot)",
+   "url": "https://www.homedepot.com/p/Quikrete-80-lb-Concrete-Mix-110180/100318511",
+   "type": "retailer",
+   "checked": "2026-12-11"
+  },
+  "S-SF-DELIVERY": {
+   "title": "Springfree: Delivery and installation",
+   "url": "https://www.springfreetrampoline.com/pages/delivery",
+   "type": "manufacturer",
+   "checked": "2026-12-11"
+  },
+  "S-SF-TIME": {
+   "title": "Springfree: How long does it take to put together a trampoline",
+   "url": "https://springfreetrampoline.com/blogs/beyond-the-bounce/how-long-does-it-take-to-put-together-a-trampoline",
+   "type": "manufacturer",
+   "checked": "2026-12-11"
+  },
+  "S-SF-SPACE": {
+   "title": "Springfree: How much space do you need for a trampoline",
+   "url": "https://springfreetrampoline.com/blogs/beyond-the-bounce/how-much-space-do-you-need-for-a-trampoline",
+   "type": "manufacturer",
+   "checked": "2026-12-11"
+  },
+  "S-ACON-16HD": {
+   "title": "ACON 16 HD Rectangular Trampoline product page",
+   "url": "https://us.acon24.com/products/trampoline-package-acon-air-16-sport-hd",
+   "type": "manufacturer",
+   "checked": "2026-12-11"
+  },
+  "S-ACON-PLACE": {
+   "title": "ACON help center: placement and installation",
+   "url": "https://support.acon24.com/hc/en-us/articles/360019957220-What-do-I-consider-in-the-placement-and-installation-of-the-trampoline",
+   "type": "manufacturer",
+   "checked": "2026-12-11"
+  },
+  "S-ACON-ASSY": {
+   "title": "ACON trampoline assembly service",
+   "url": "https://us.acon24.com/pages/trampoline-assembly-service",
+   "type": "manufacturer",
+   "checked": "2026-12-11"
+  },
+  "S-SKY-YARD": {
+   "title": "Skywalker Trampolines: Will a trampoline fit in my yard?",
+   "url": "https://skywalkertrampolines.com/blogs/news/will-a-trampoline-fit-in-my-yard",
+   "type": "manufacturer",
+   "checked": "2026-12-11"
+  },
+  "S-TX811": {
+   "title": "Texas 811: Homeowners",
+   "url": "https://texas811.org/homeowner",
+   "type": "agency",
+   "checked": "2026-12-11"
+  },
+  "S-WDL-STD": {
+   "title": "The Woodlands Township 2024 Residential Development Standards",
+   "url": "https://www.thewoodlandstownship-tx.gov/files/sharedassets/main/v/2/covenant-administration/documents/2024-residential-standards-recorded-12-10-2024.pdf",
+   "type": "township",
+   "checked": "2026-12-11"
+  },
+  "S-HB-INGROUND": {
+   "title": "HandyBuddy: In-ground basketball hoop installation",
+   "url": "https://www.handybuddy.com/services/outdoor-play-installation/basketball-hoop-installation/in-ground-basketball-hoop-installation/",
+   "type": "competitor",
+   "checked": "2026-12-11"
+  },
+  "S-HB-CATALOG": {
+   "title": "HandyBuddy model-level installation listings (pricing research, Dec 10 2026)",
+   "url": "https://www.handybuddy.com/services/outdoor-play-installation/",
+   "type": "competitor",
+   "checked": "2026-12-11"
+  },
+  "S-AP-INGROUND": {
+   "title": "Assembly Pros: In-ground basketball goal installation",
+   "url": "https://assemblypros.com/services/in-ground-basketball-goal-installation",
+   "type": "competitor",
+   "checked": "2026-12-11"
+  },
+  "S-WM-TRAMP": {
+   "title": "Walmart trampoline assembly service (by Angi)",
+   "url": "https://www.walmart.com/ip/Trampoline-Assembly-Service/729149041",
+   "type": "competitor",
+   "checked": "2026-12-11"
+  },
+  "S-WM-HOOP": {
+   "title": "Walmart assembly services: portable basketball hoop",
+   "url": "https://www.walmart.com/browse/services/assembly-and-installation-services/6163033_3205259",
+   "type": "competitor",
+   "checked": "2026-12-11"
+  },
+  "S-SAMS-TRAMP": {
+   "title": "Sam's Club trampoline assembly service (by Angi)",
+   "url": "https://www.samsclub.com/ip/Trampoline-Assembly-Service/13585824164",
+   "type": "competitor",
+   "checked": "2026-12-11"
+  },
+  "S-TT-HOOP": {
+   "title": "Thumbtack: basketball hoop installation cost guide",
+   "url": "https://www.thumbtack.com/p/basketball-hoop-installation-cost",
+   "type": "cost guide",
+   "checked": "2026-12-11"
+  },
+  "S-AT-HOU-TRAMP": {
+   "title": "Airtasker: trampoline assembly tasks, Houston TX",
+   "url": "https://www.airtasker.com/us/services/trampoline-assembly/houston-tx/",
+   "type": "job posts",
+   "checked": "2026-12-11"
+  },
+  "S-AT-TX-HOOP": {
+   "title": "Airtasker: basketball hoop assembly tasks, Texas",
+   "url": "https://www.airtasker.com/us/services/basketball-hoop-system-assembly/tx/",
+   "type": "job posts",
+   "checked": "2026-12-11"
+  },
+  "S-OWNER": {
+   "title": "Owner's preliminary price (Brennan Brooks, Dec 11 2026)",
+   "url": null,
+   "type": "owner",
+   "checked": "2026-12-11"
+  },
+  "S-SITE": {
+   "title": "playguardpros.com existing service-area data (_src/art.py)",
+   "url": null,
+   "type": "internal",
+   "checked": "2026-12-11"
+  }
+ },
+ "brands": [
+  {
+   "id": "goalrilla",
+   "name": "Goalrilla",
+   "category": "basketball",
+   "manufacturer": "Escalade Sports",
+   "website": "https://www.goalrilla.com/",
+   "segment": "premium",
+   "note": "Uses a 9 in anchor kit shared across Goalrilla goals.",
+   "sources": [
+    "S-GR-INSTALL",
+    "S-GR-ANCHORS",
+    "S-ESC-FAQ"
+   ],
+   "model_count": 3,
+   "aliases": [
+    "gorilla",
+    "goal rilla",
+    "goalrila",
+    "goalrillla"
+   ],
+   "foundation": [
+    "fd-goalrilla-9in-anchor"
+   ],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "goaliath",
+   "name": "Goaliath",
+   "category": "basketball",
+   "manufacturer": "Escalade Sports",
+   "website": "https://www.goalrilla.com/",
+   "segment": "mid-range",
+   "note": "Sold on goalrilla.com; uses the 7 in anchor kit shared with Silverback.",
+   "sources": [
+    "S-ESC-FAQ",
+    "S-GR-ANCHORS",
+    "S-GL-MANUAL"
+   ],
+   "model_count": 2,
+   "aliases": [
+    "goliath",
+    "goaliah",
+    "goal iath"
+   ],
+   "foundation": [
+    "fd-escalade-7in-anchor"
+   ],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "silverback",
+   "name": "Silverback",
+   "category": "basketball",
+   "manufacturer": "Escalade Sports",
+   "website": null,
+   "segment": "mid-range",
+   "note": "7 in anchor kit fits Silverback and Goaliath, not Goalrilla.",
+   "sources": [
+    "S-SB-ANCHOR",
+    "S-GR-ANCHORS"
+   ],
+   "model_count": 1,
+   "aliases": [
+    "silver back"
+   ],
+   "foundation": [
+    "fd-escalade-7in-anchor"
+   ],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "lifetime",
+   "name": "Lifetime",
+   "category": "basketball",
+   "manufacturer": "Lifetime Products",
+   "website": "https://www.lifetime.com/",
+   "segment": "entry to mid-range",
+   "note": "Makes in-ground, bolt-down and portable systems.",
+   "sources": [
+    "S-LT-BLOG"
+   ],
+   "model_count": 12,
+   "aliases": [
+    "life time"
+   ],
+   "foundation": [
+    "fd-lifetime-inground",
+    "fd-lifetime-boltdown"
+   ],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "spalding",
+   "name": "Spalding",
+   "category": "basketball",
+   "manufacturer": null,
+   "website": "https://www.spalding.com/",
+   "segment": "entry to mid-range",
+   "note": null,
+   "sources": [
+    "S-SP-M886717"
+   ],
+   "model_count": 6,
+   "aliases": [
+    "spaulding",
+    "spaldin"
+   ],
+   "foundation": [
+    "fd-spalding-m886717"
+   ],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "first-team",
+   "name": "First Team",
+   "category": "basketball",
+   "manufacturer": "First Team Sports",
+   "website": "https://www.firstteaminc.com/",
+   "segment": "mid-range to commercial",
+   "note": "Many fixed-height goals are set directly in concrete.",
+   "sources": [
+    "S-FT-VECTOR"
+   ],
+   "model_count": 32,
+   "aliases": [
+    "firstteam",
+    "1st team"
+   ],
+   "foundation": [
+    "fd-firstteam-vector"
+   ],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "goalsetter",
+   "name": "Goalsetter",
+   "category": "basketball",
+   "manufacturer": "Goalsetter Systems",
+   "website": null,
+   "segment": "premium",
+   "note": "Signature Series uses a 4 in ground anchor.",
+   "sources": [
+    "S-GS-SIG"
+   ],
+   "model_count": 3,
+   "aliases": [
+    "goal setter"
+   ],
+   "foundation": [
+    "fd-goalsetter-signature"
+   ],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "bison",
+   "name": "Bison",
+   "category": "basketball",
+   "manufacturer": "Bison Inc.",
+   "website": null,
+   "segment": "commercial and residential",
+   "note": "PR-series gooseneck poles are set in a concrete footing.",
+   "sources": [
+    "S-BISON-PR"
+   ],
+   "model_count": 0,
+   "aliases": [],
+   "foundation": [
+    "fd-bison-pr"
+   ],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "mega-slam",
+   "name": "Mega Slam Hoops",
+   "category": "basketball",
+   "manufacturer": null,
+   "website": null,
+   "segment": "premium",
+   "note": null,
+   "sources": [],
+   "model_count": 2,
+   "aliases": [
+    "megaslam",
+    "mega slam"
+   ],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "ironclad",
+   "name": "Ironclad",
+   "category": "basketball",
+   "manufacturer": null,
+   "website": null,
+   "segment": "premium",
+   "note": null,
+   "sources": [],
+   "model_count": 1,
+   "aliases": [],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "nba",
+   "name": "NBA (licensed)",
+   "category": "basketball",
+   "manufacturer": null,
+   "website": null,
+   "segment": null,
+   "note": null,
+   "sources": [],
+   "model_count": 1,
+   "aliases": [],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "springfree",
+   "name": "Springfree",
+   "category": "trampoline",
+   "manufacturer": "Springfree Trampoline",
+   "website": "https://www.springfreetrampoline.com/",
+   "segment": "premium, springless",
+   "note": "Springless flexible-rod design. Offers its own delivery and installation in install zones.",
+   "sources": [
+    "S-SF-DELIVERY",
+    "S-SF-TIME",
+    "S-SF-SPACE"
+   ],
+   "model_count": 4,
+   "aliases": [
+    "spring free",
+    "springfre",
+    "spring-free"
+   ],
+   "foundation": [],
+   "clearance": [
+    "cl-springfree"
+   ],
+   "assembly_time": [
+    "2-3 hours with 2 people (delivery page); by size: 8 ft 1.5-3 h, 12 ft 2.5-4 h, 14 ft 2.5-5 h, 15 ft 3-6 h; net adds 30-60 min"
+   ]
+  },
+  {
+   "id": "acon",
+   "name": "ACON",
+   "category": "trampoline",
+   "manufacturer": "Distributacon Inc. (US)",
+   "website": "https://us.acon24.com/",
+   "segment": "premium",
+   "note": "Finnish brand; US assembly service is provided through HandyBuddy.",
+   "sources": [
+    "S-ACON-16HD",
+    "S-ACON-ASSY",
+    "S-ACON-PLACE"
+   ],
+   "model_count": 5,
+   "aliases": [
+    "akon"
+   ],
+   "foundation": [],
+   "clearance": [
+    "cl-acon"
+   ],
+   "assembly_time": []
+  },
+  {
+   "id": "vuly",
+   "name": "Vuly",
+   "category": "trampoline",
+   "manufacturer": null,
+   "website": null,
+   "segment": "premium",
+   "note": "Springfree's guide estimates 2-4 hours to build a Vuly.",
+   "sources": [
+    "S-SF-TIME"
+   ],
+   "model_count": 7,
+   "aliases": [
+    "vuley",
+    "vully"
+   ],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": [
+    "around 2-4 hours, by model (Springfree's estimate, not Vuly's)"
+   ]
+  },
+  {
+   "id": "skywalker",
+   "name": "Skywalker Trampolines",
+   "category": "trampoline",
+   "manufacturer": null,
+   "website": "https://skywalkertrampolines.com/",
+   "segment": "entry to mid-range",
+   "note": null,
+   "sources": [
+    "S-SKY-YARD"
+   ],
+   "model_count": 8,
+   "aliases": [
+    "sky walker",
+    "skywalk"
+   ],
+   "foundation": [],
+   "clearance": [
+    "cl-skywalker"
+   ],
+   "assembly_time": []
+  },
+  {
+   "id": "jumpflex",
+   "name": "Jumpflex",
+   "category": "trampoline",
+   "manufacturer": null,
+   "website": null,
+   "segment": "mid-range",
+   "note": null,
+   "sources": [],
+   "model_count": 3,
+   "aliases": [
+    "jump flex"
+   ],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "zupapa",
+   "name": "Zupapa",
+   "category": "trampoline",
+   "manufacturer": null,
+   "website": null,
+   "segment": "entry",
+   "note": null,
+   "sources": [],
+   "model_count": 3,
+   "aliases": [
+    "zupappa"
+   ],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "upper-bounce",
+   "name": "Upper Bounce",
+   "category": "trampoline",
+   "manufacturer": null,
+   "website": null,
+   "segment": "entry",
+   "note": null,
+   "sources": [],
+   "model_count": 4,
+   "aliases": [
+    "upperbounce"
+   ],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "jumpking",
+   "name": "JumpKing",
+   "category": "trampoline",
+   "manufacturer": null,
+   "website": null,
+   "segment": "entry",
+   "note": null,
+   "sources": [],
+   "model_count": 2,
+   "aliases": [
+    "jump king"
+   ],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "spacejump",
+   "name": "SpaceJump",
+   "category": "trampoline",
+   "manufacturer": null,
+   "website": null,
+   "segment": "entry",
+   "note": null,
+   "sources": [],
+   "model_count": 3,
+   "aliases": [
+    "space jump"
+   ],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "sportspower",
+   "name": "Sportspower",
+   "category": "trampoline",
+   "manufacturer": null,
+   "website": null,
+   "segment": "entry",
+   "note": null,
+   "sources": [],
+   "model_count": 3,
+   "aliases": [],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "agame",
+   "name": "AGame",
+   "category": "trampoline",
+   "manufacturer": null,
+   "website": null,
+   "segment": "entry",
+   "note": null,
+   "sources": [],
+   "model_count": 1,
+   "aliases": [],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "kangaroo-hoppers",
+   "name": "Kangaroo Hoppers",
+   "category": "trampoline",
+   "manufacturer": null,
+   "website": null,
+   "segment": "entry",
+   "note": null,
+   "sources": [],
+   "model_count": 1,
+   "aliases": [],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "avyna",
+   "name": "Avyna",
+   "category": "trampoline",
+   "manufacturer": null,
+   "website": null,
+   "segment": "in-ground and above-ground",
+   "note": null,
+   "sources": [],
+   "model_count": 1,
+   "aliases": [],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "plum",
+   "name": "Plum",
+   "category": "trampoline",
+   "manufacturer": null,
+   "website": null,
+   "segment": "entry",
+   "note": null,
+   "sources": [],
+   "model_count": 1,
+   "aliases": [],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "calmmax",
+   "name": "CalmMax",
+   "category": "trampoline",
+   "manufacturer": null,
+   "website": null,
+   "segment": "entry",
+   "note": null,
+   "sources": [],
+   "model_count": 1,
+   "aliases": [],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "galactic-xtreme",
+   "name": "Galactic Xtreme",
+   "category": "trampoline",
+   "manufacturer": null,
+   "website": null,
+   "segment": "entry",
+   "note": null,
+   "sources": [],
+   "model_count": 1,
+   "aliases": [],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": []
+  },
+  {
+   "id": "merax",
+   "name": "Merax",
+   "category": "trampoline",
+   "manufacturer": null,
+   "website": null,
+   "segment": "entry",
+   "note": null,
+   "sources": [],
+   "model_count": 1,
+   "aliases": [],
+   "foundation": [],
+   "clearance": [],
+   "assembly_time": []
+  }
+ ],
+ "foundations": [
+  {
+   "id": "fd-goalrilla-9in-anchor",
+   "brand": "goalrilla",
+   "name": "Goalrilla 9 in anchor system (all Goalrilla goals)",
+   "method": "anchor bolt kit in concrete",
+   "hole_diameter_in": "16",
+   "hole_depth_in": "48",
+   "bell": "belled to 20 in at the bottom",
+   "concrete": "11 x 80-lb bags (buy 12-13)",
+   "cure": "at least 72 hours; erect on day 5",
+   "people": "at least 3",
+   "extra": "High-strength mix meeting ASTM C387. Keep the anchor independent of the court; use an expansion joint if poured together.",
+   "kit_price": 149.95,
+   "sources": [
+    "S-GR-INSTALL",
+    "S-ESC-FAQ",
+    "S-GR-ANCHORS"
+   ],
+   "applies_to": [
+    "goalrilla"
+   ]
+  },
+  {
+   "id": "fd-escalade-7in-anchor",
+   "brand": "goaliath",
+   "name": "7 in anchor kit (Goaliath and Silverback in-ground)",
+   "method": "anchor bolt kit in concrete",
+   "hole_diameter_in": "16",
+   "hole_depth_in": "36",
+   "bell": "belled to 20 in at the bottom",
+   "concrete": "9 x 80-lb bags (2-3 extra recommended)",
+   "cure": "at least 72 hours",
+   "people": "4 adults for goal assembly (Goaliath manual)",
+   "extra": "Kit includes rebar. Not compatible with Goalrilla. Escalade calls 36 in the absolute minimum depth.",
+   "kit_price": 109.95,
+   "sources": [
+    "S-ESC-FAQ",
+    "S-GL-MANUAL",
+    "S-SB-ANCHOR",
+    "S-GR-ANCHORS"
+   ],
+   "applies_to": [
+    "goaliath",
+    "silverback"
+   ]
+  },
+  {
+   "id": "fd-lifetime-inground",
+   "brand": "lifetime",
+   "name": "Lifetime in-ground systems",
+   "method": "in-ground (pole sleeve set in concrete)",
+   "hole_diameter_in": "18-24 (round)",
+   "hole_depth_in": "21-24",
+   "bell": null,
+   "concrete": "420-640 lb, by system size",
+   "cure": "3 days (72 hours)",
+   "people": "not alone (count not stated)",
+   "extra": "Bricks or patio blocks go in the hole as a base (not included).",
+   "kit_price": null,
+   "sources": [
+    "S-LT-BLOG"
+   ],
+   "applies_to": [
+    "lifetime"
+   ]
+  },
+  {
+   "id": "fd-lifetime-boltdown",
+   "brand": "lifetime",
+   "name": "Lifetime bolt-down systems",
+   "method": "bolt-down (anchor bolts in concrete)",
+   "hole_diameter_in": "21 x 21 (square)",
+   "hole_depth_in": "30-48, by system size",
+   "bell": "belled at the bottom",
+   "concrete": "1,040-1,680 lb, by system size",
+   "cure": "at least 3 days (72 hours)",
+   "people": "not alone (count not stated)",
+   "extra": null,
+   "kit_price": null,
+   "sources": [
+    "S-LT-BLOG"
+   ],
+   "applies_to": [
+    "lifetime"
+   ]
+  },
+  {
+   "id": "fd-spalding-m886717",
+   "brand": "spalding",
+   "name": "Spalding in-ground system (manual M886717)",
+   "method": "in-ground (pole set in concrete)",
+   "hole_diameter_in": null,
+   "hole_depth_in": null,
+   "bell": null,
+   "concrete": "1,250 lb listed on the manual cover",
+   "cure": "at least 72 hours; longer in cold, wet or humid weather",
+   "people": "3 capable adults",
+   "extra": "Manual tells you to check local building codes for hole depth, and to keep the pole 20 ft from overhead power lines.",
+   "kit_price": null,
+   "sources": [
+    "S-SP-M886717"
+   ],
+   "applies_to": [
+    "spalding"
+   ]
+  },
+  {
+   "id": "fd-firstteam-vector",
+   "brand": "first-team",
+   "name": "First Team Vector Series",
+   "method": "direct burial (pole set in wet concrete)",
+   "hole_diameter_in": "12 minimum",
+   "hole_depth_in": "36",
+   "bell": null,
+   "concrete": "wet premixed concrete (amount not stated)",
+   "cure": "24 hours minimum before assembly continues",
+   "people": null,
+   "extra": "Pole set leaving 108 in above the playing surface.",
+   "kit_price": null,
+   "sources": [
+    "S-FT-VECTOR"
+   ],
+   "applies_to": [
+    "first-team"
+   ]
+  },
+  {
+   "id": "fd-goalsetter-signature",
+   "brand": "goalsetter",
+   "name": "Goalsetter Contender and Champion (Signature Series)",
+   "method": "4 in ground anchor in concrete",
+   "hole_diameter_in": "14-16",
+   "hole_depth_in": "48 minimum (48-50)",
+   "bell": null,
+   "concrete": "10-14 x 60-lb bags, or about 1 cu yd ready-mix",
+   "cure": "48 hours",
+   "people": "2-3 able to lift 90-100 lb",
+   "extra": "Pole 4 x 4 in.",
+   "kit_price": null,
+   "sources": [
+    "S-GS-SIG"
+   ],
+   "applies_to": [
+    "goalsetter"
+   ]
+  },
+  {
+   "id": "fd-bison-pr",
+   "brand": "bison",
+   "name": "Bison PR-series gooseneck systems",
+   "method": "direct burial (pole set in concrete footing)",
+   "hole_diameter_in": "12",
+   "hole_depth_in": "48",
+   "bell": "widen the bottom 1/3 to 1/2 into a bell",
+   "concrete": "about 5 cu ft quick-dry",
+   "cure": "48 hours",
+   "people": null,
+   "extra": null,
+   "kit_price": null,
+   "sources": [
+    "S-BISON-PR"
+   ],
+   "applies_to": [
+    "bison"
+   ]
+  }
+ ],
+ "clearance": [
+  {
+   "id": "cl-acon",
+   "brand": "acon",
+   "side": "at least 3 ft (product page) / at least 6 ft from walls, fences, vehicles and other play areas (help center)",
+   "overhead": "24 ft",
+   "conflict": true,
+   "notes": "ACON's own pages give two different side clearances. We plan to the larger one. Not for hard surfaces; standard models are not meant to be sunk in the ground.",
+   "sources": [
+    "S-ACON-16HD",
+    "S-ACON-PLACE"
+   ]
+  },
+  {
+   "id": "cl-springfree",
+   "brand": "springfree",
+   "side": "3-5 ft (Springfree's summary of manufacturer guidance)",
+   "overhead": "24 ft (cites ASTM F2225)",
+   "conflict": false,
+   "notes": "Room needed: 10 ft model 20 x 20 ft, 12 ft 22 x 22 ft, 14 ft 24 x 24 ft (with 5 ft clearance each side).",
+   "sources": [
+    "S-SF-SPACE"
+   ]
+  },
+  {
+   "id": "cl-skywalker",
+   "brand": "skywalker",
+   "side": "at least 2-3 ft on all sides; add 6 ft to both frame dimensions",
+   "overhead": "24 ft",
+   "conflict": false,
+   "notes": "Example: a 16 x 16 ft frame needs a 22 x 22 ft clear area.",
+   "sources": [
+    "S-SKY-YARD"
+   ]
+  }
+ ],
+ "assembly_time": [
+  {
+   "brand": "springfree",
+   "text": "2-3 hours with 2 people (delivery page); by size: 8 ft 1.5-3 h, 12 ft 2.5-4 h, 14 ft 2.5-5 h, 15 ft 3-6 h; net adds 30-60 min",
+   "sources": [
+    "S-SF-DELIVERY",
+    "S-SF-TIME"
+   ]
+  },
+  {
+   "brand": "vuly",
+   "text": "around 2-4 hours, by model (Springfree's estimate, not Vuly's)",
+   "sources": [
+    "S-SF-TIME"
+   ]
+  }
+ ],
+ "models": [
+  {
+   "id": "bb-lifetime-adjustable-52-in-mvp-portable-basketball-hoop",
+   "category": "basketball",
+   "brand": "lifetime",
+   "name": "Adjustable 52\" MVP Portable Basketball Hoop",
+   "mount": "portable",
+   "backboard_in": 52,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0316",
+   "draft_install_price": 299,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/lifetime-assembly-installation/adjustable-52-mvp-portable-basketball-hoop-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 295.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/lifetime-assembly-installation/adjustable-52-mvp-portable-basketball-hoop-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-spalding-momentous-ez-assembly-portable-basketball-hoop",
+   "category": "basketball",
+   "brand": "spalding",
+   "name": "Momentous EZ Assembly Portable Basketball Hoop",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0317",
+   "draft_install_price": 299,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/spalding-basketball-hoop-assembly/momentous-ez-assembly-portable-basketball-hoop-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 255.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/spalding-basketball-hoop-assembly/momentous-ez-assembly-portable-basketball-hoop-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-goaliath-60in-ignite-in-ground-basketball-hoop",
+   "category": "basketball",
+   "brand": "goaliath",
+   "name": "Goaliath 60in Ignite In-ground Basketball Hoop",
+   "mount": "in-ground anchor kit",
+   "backboard_in": 60,
+   "backboard_material": null,
+   "foundation": "fd-escalade-7in-anchor",
+   "catalog_id": "PG-0318",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/goalrilla-installation/goaliath-60in-ignite-in-ground-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 875.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/goalrilla-installation/goaliath-60in-ignite-in-ground-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name from installer listings; footing from the maker's brand-wide instructions",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-goalrilla-60in-in-ground-basketball-hoop",
+   "category": "basketball",
+   "brand": "goalrilla",
+   "name": "60in In-ground Basketball Hoop",
+   "mount": "in-ground anchor kit",
+   "backboard_in": 60,
+   "backboard_material": null,
+   "foundation": "fd-goalrilla-9in-anchor",
+   "catalog_id": "PG-0319",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/goalrilla-installation/60in-in-ground-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 875.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/goalrilla-installation/60in-in-ground-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name from installer listings; footing from the maker's brand-wide instructions",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-spalding-the-beast-portable-basketball-hoop",
+   "category": "basketball",
+   "brand": "spalding",
+   "name": "The Beast Portable Basketball Hoop",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0320",
+   "draft_install_price": 419,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/spalding-basketball-hoop-assembly/the-beast-portable-basketball-hoop-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 435.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/spalding-basketball-hoop-assembly/the-beast-portable-basketball-hoop-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-lifetime-all-star-50-in-portable-basketball-hoop",
+   "category": "basketball",
+   "brand": "lifetime",
+   "name": "All Star 50\"Portable Basketball Hoop",
+   "mount": "portable",
+   "backboard_in": 50,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0321",
+   "draft_install_price": 299,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/lifetime-assembly-installation/all-star-portable-basketball-hoop-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 240.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/lifetime-assembly-installation/all-star-portable-basketball-hoop-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-lifetime-54-in-mammoth-portable-basketball-hoop-w-tempered-glass",
+   "category": "basketball",
+   "brand": "lifetime",
+   "name": "54\" Mammoth Portable Basketball Hoop w/ Tempered Glass",
+   "mount": "portable",
+   "backboard_in": 54,
+   "backboard_material": "tempered glass",
+   "foundation": null,
+   "catalog_id": "PG-0322",
+   "draft_install_price": 309,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/lifetime-assembly-installation/54-mammoth-portable-basketball-hoop-w-tempered-glass-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 320.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/lifetime-assembly-installation/54-mammoth-portable-basketball-hoop-w-tempered-glass-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-goalrilla-72in-in-ground-basketball-hoop",
+   "category": "basketball",
+   "brand": "goalrilla",
+   "name": "72in In-ground Basketball Hoop",
+   "mount": "in-ground anchor kit",
+   "backboard_in": 72,
+   "backboard_material": null,
+   "foundation": "fd-goalrilla-9in-anchor",
+   "catalog_id": "PG-0323",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/goalrilla-installation/72in-in-ground-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 995.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/goalrilla-installation/72in-in-ground-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name from installer listings; footing from the maker's brand-wide instructions",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-silverback-in-ground-basketball-hoop",
+   "category": "basketball",
+   "brand": "silverback",
+   "name": "In-Ground Basketball Hoop",
+   "mount": "in-ground anchor kit",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": "fd-escalade-7in-anchor",
+   "catalog_id": "PG-0324",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/silverback/in-ground-basketball-hoop-installation-02/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 845.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/silverback/in-ground-basketball-hoop-installation-02/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name from installer listings; footing from the maker's brand-wide instructions",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-goalrilla-54in-in-ground-basketball-hoop",
+   "category": "basketball",
+   "brand": "goalrilla",
+   "name": "54in In-ground Basketball Hoop",
+   "mount": "in-ground anchor kit",
+   "backboard_in": 54,
+   "backboard_material": null,
+   "foundation": "fd-goalrilla-9in-anchor",
+   "catalog_id": "PG-0325",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/goalrilla-installation/54in-in-ground-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 835.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/goalrilla-installation/54in-in-ground-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name from installer listings; footing from the maker's brand-wide instructions",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-lifetime-adjustable-in-ground-basketball-hoop",
+   "category": "basketball",
+   "brand": "lifetime",
+   "name": "Adjustable In-ground Basketball Hoop",
+   "mount": "in-ground (pole sleeve in concrete)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": "fd-lifetime-inground",
+   "catalog_id": "PG-0326",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/lifetime-assembly-installation/adjustable-in-ground-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 675.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/lifetime-assembly-installation/adjustable-in-ground-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name from installer listings; footing from the maker's brand-wide instructions",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-lifetime-adjustable-portable-basketball-hoop",
+   "category": "basketball",
+   "brand": "lifetime",
+   "name": "Adjustable Portable Basketball Hoop",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0327",
+   "draft_install_price": 299,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/lifetime-assembly-installation/adjustable-portable-basketball-hoop-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 185.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/lifetime-assembly-installation/adjustable-portable-basketball-hoop-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-spalding-angled-portable-pro-glide-basketball-hoop",
+   "category": "basketball",
+   "brand": "spalding",
+   "name": "Angled Portable Pro Glide Basketball Hoop",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0328",
+   "draft_install_price": 369,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/spalding-basketball-hoop-assembly/angled-portable-pro-glide-basketball-hoop-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 385.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/spalding-basketball-hoop-assembly/angled-portable-pro-glide-basketball-hoop-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-goaliath-54in-prodigy-in-ground-basketball-hoop",
+   "category": "basketball",
+   "brand": "goaliath",
+   "name": "Goaliath 54in Prodigy In-ground Basketball Hoop",
+   "mount": "in-ground anchor kit",
+   "backboard_in": 54,
+   "backboard_material": null,
+   "foundation": "fd-escalade-7in-anchor",
+   "catalog_id": "PG-0329",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/goalrilla-installation/goaliath-54in-prodigy-in-ground-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 835.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/goalrilla-installation/goaliath-54in-prodigy-in-ground-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name from installer listings; footing from the maker's brand-wide instructions",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-spalding-ultimate-hybrid-portable-basketball-hoop",
+   "category": "basketball",
+   "brand": "spalding",
+   "name": "Ultimate Hybrid Portable Basketball Hoop",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0330",
+   "draft_install_price": 379,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/spalding-basketball-hoop-assembly/ultimate-hybrid-portable-basketball-hoop-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 395.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/spalding-basketball-hoop-assembly/ultimate-hybrid-portable-basketball-hoop-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-mega-slam-megaslam-adjustable-height-basketball-hoop",
+   "category": "basketball",
+   "brand": "mega-slam",
+   "name": "MegaSlam Adjustable Height Basketball Hoop",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0331",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/mega-slam-hoops-installation/megaslam-adjustable-height-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 995.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/mega-slam-hoops-installation/megaslam-adjustable-height-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-lifetime-rookie-youth-32-in-portable-basketball-hoop",
+   "category": "basketball",
+   "brand": "lifetime",
+   "name": "Rookie Youth 32\" Portable Basketball Hoop",
+   "mount": "portable",
+   "backboard_in": 32,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0332",
+   "draft_install_price": 299,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/lifetime-assembly-installation/rookie-youth-32-portable-basketball-hoop-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 185.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/lifetime-assembly-installation/rookie-youth-32-portable-basketball-hoop-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-attack-in-ground-adjustable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Attack In-ground Adjustable Basketball Goal",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0333",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/attack-in-ground-adjustable-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 735.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/attack-in-ground-adjustable-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-nba-72in-in-ground-adjustable-basketball-hoop",
+   "category": "basketball",
+   "brand": "nba",
+   "name": "72in In-Ground Adjustable Basketball Hoop",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": 72,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0334",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/nba-basketball-hoop-installation/72in-in-ground-adjustable-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 865.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/nba-basketball-hoop-installation/72in-in-ground-adjustable-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-lifetime-cross-over-portable-basketball-hoop",
+   "category": "basketball",
+   "brand": "lifetime",
+   "name": "Cross Over Portable Basketball Hoop",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0335",
+   "draft_install_price": 299,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/lifetime-assembly-installation/cross-over-portable-basketball-hoop-assembly-experts/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 245.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/lifetime-assembly-installation/cross-over-portable-basketball-hoop-assembly-experts/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-lifetime-mammoth-bolt-down-in-ground-basketball-hoop",
+   "category": "basketball",
+   "brand": "lifetime",
+   "name": "Mammoth Bolt Down In-Ground Basketball Hoop",
+   "mount": "bolt-down (anchor bolts in concrete)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": "fd-lifetime-boltdown",
+   "catalog_id": "PG-0336",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/lifetime-assembly-installation/mammoth-bolt-down-in-ground-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 765.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/lifetime-assembly-installation/mammoth-bolt-down-in-ground-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name from installer listings; footing from the maker's brand-wide instructions",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-lifetime-54in-mammoth-legend-in-ground-basketball-hoop",
+   "category": "basketball",
+   "brand": "lifetime",
+   "name": "54in Mammoth Legend In-Ground Basketball Hoop",
+   "mount": "in-ground (pole sleeve in concrete)",
+   "backboard_in": 54,
+   "backboard_material": null,
+   "foundation": "fd-lifetime-inground",
+   "catalog_id": "PG-0337",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/lifetime-assembly-installation/54in-mammoth-legend-in-ground-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 735.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/lifetime-assembly-installation/54in-mammoth-legend-in-ground-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name from installer listings; footing from the maker's brand-wide instructions",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-mega-slam-fx-fixed-height-basketball-hoop",
+   "category": "basketball",
+   "brand": "mega-slam",
+   "name": "FX Fixed-Height Basketball Hoop",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0338",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/mega-slam-hoops-installation/fx-fixed-height-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 875.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/mega-slam-hoops-installation/fx-fixed-height-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-spalding-888-series-in-ground-basketball-hoop",
+   "category": "basketball",
+   "brand": "spalding",
+   "name": "888-Series In-Ground Basketball Hoop",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0339",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/spalding-basketball-hoop-assembly/888-series-in-ground-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 845.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/spalding-basketball-hoop-assembly/888-series-in-ground-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-acon-x-17ft-rectangular-trampoline",
+   "category": "trampoline",
+   "brand": "acon",
+   "name": "X 17ft Rectangular Trampoline",
+   "size_ft": 17,
+   "shape": "rectangular",
+   "type": null,
+   "catalog_id": "PG-0340",
+   "draft_install_price": 709,
+   "draft_crew": 2,
+   "draft_hours": 4.2,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/acon-trampoline-assembly/x-17ft-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 735.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/acon-trampoline-assembly/x-17ft-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-acon-16-hd",
+   "category": "trampoline",
+   "brand": "acon",
+   "name": "ACON 16 HD Rectangular Trampoline",
+   "size_ft": "16 (mat 171 x 86 in; footprint 17 x 9.8 ft)",
+   "shape": "rectangular",
+   "type": "spring",
+   "family": "ACON Air",
+   "footprint_ft": [
+    17,
+    9.8
+   ],
+   "frame": "2.4 in tube, 0.10 in wall",
+   "springs": "140 x 10 in, galvanized",
+   "max_user_lb": "330 (CE/ASTM-certified limit on the spec sheet; marketing text says no single-user limit)",
+   "enclosure": "included, 130 in high",
+   "anchor_kit": "included (ACON HD anchor kit, 2 anchors)",
+   "warranty": "frame 10 yr (hardware 2), springs 5, mat 5, pad 2, net 1",
+   "standards": "ASTM and CE (manufacturer claim)",
+   "price_obs": [
+    {
+     "price": 2199.0,
+     "source": "S-ACON-16HD",
+     "note": "bundle sale price; list $2,798",
+     "date": "2026-12-10"
+    }
+   ],
+   "aliases": [
+    "acon 16hd",
+    "acon air 16 sport hd",
+    "acon 16 rectangle",
+    "acon 17x10"
+   ],
+   "sources": [
+    "S-ACON-16HD",
+    "S-ACON-PLACE"
+   ],
+   "catalog_id": "PG-0341",
+   "draft_install_price": 679,
+   "draft_crew": 2,
+   "draft_hours": 3.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/acon-trampoline-assembly/16hd-rectangular-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 705.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/acon-trampoline-assembly/16hd-rectangular-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "manufacturer data",
+   "confidence": "high",
+   "last_checked": "2026-12-11",
+   "missing": []
+  },
+  {
+   "id": "tr-acon-13-hd-rectangular-trampoline",
+   "category": "trampoline",
+   "brand": "acon",
+   "name": "13 HD Rectangular Trampoline",
+   "size_ft": null,
+   "shape": "rectangular",
+   "type": null,
+   "catalog_id": "PG-0342",
+   "draft_install_price": 609,
+   "draft_crew": 2,
+   "draft_hours": 3.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/acon-trampoline-assembly/13hd-rectangular-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 635.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/acon-trampoline-assembly/13hd-rectangular-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-jumpflex-mega-trampoline",
+   "category": "trampoline",
+   "brand": "jumpflex",
+   "name": "MEGA\u2122 Trampoline",
+   "size_ft": null,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0343",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/jumpflex-assembly/mega-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 375.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/jumpflex-assembly/mega-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-acon-air-gen-2-0-round-trampoline",
+   "category": "trampoline",
+   "brand": "acon",
+   "name": "Air GEN 2.0 Round Trampoline",
+   "size_ft": null,
+   "shape": "round",
+   "type": null,
+   "catalog_id": "PG-0344",
+   "draft_install_price": 539,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/acon-trampoline-assembly/air-gen2-round-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 565.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/acon-trampoline-assembly/air-gen2-round-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-springfree-jumbo-square-trampoline",
+   "category": "trampoline",
+   "brand": "springfree",
+   "name": "Jumbo Square Trampoline",
+   "size_ft": null,
+   "shape": "square",
+   "type": "springless (flexible rods)",
+   "catalog_id": "PG-0345",
+   "draft_install_price": 599,
+   "draft_crew": 2,
+   "draft_hours": 4.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/springfree-trampoline-assembly/jumbo-square-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 395.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/springfree-trampoline-assembly/jumbo-square-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-jumpflex-hero-trampoline",
+   "category": "trampoline",
+   "brand": "jumpflex",
+   "name": "HERO\u2122 Trampoline",
+   "size_ft": null,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0346",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/jumpflex-assembly/hero-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 305.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/jumpflex-assembly/hero-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-springfree-oval-trampoline",
+   "category": "trampoline",
+   "brand": "springfree",
+   "name": "Oval Trampoline",
+   "size_ft": null,
+   "shape": "oval",
+   "type": "springless (flexible rods)",
+   "catalog_id": "PG-0347",
+   "draft_install_price": 599,
+   "draft_crew": 2,
+   "draft_hours": 4.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/springfree-trampoline-assembly/oval-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 365.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/springfree-trampoline-assembly/oval-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-zupapa-rectangular-trampoline",
+   "category": "trampoline",
+   "brand": "zupapa",
+   "name": "Rectangular Trampoline",
+   "size_ft": null,
+   "shape": "rectangular",
+   "type": null,
+   "catalog_id": "PG-0348",
+   "draft_install_price": 509,
+   "draft_crew": 2,
+   "draft_hours": 3.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/zupapa-assembly/rectangular-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 285.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/zupapa-assembly/rectangular-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-springfree-large-square-trampoline",
+   "category": "trampoline",
+   "brand": "springfree",
+   "name": "Large Square Trampoline",
+   "size_ft": null,
+   "shape": "square",
+   "type": "springless (flexible rods)",
+   "catalog_id": "PG-0349",
+   "draft_install_price": 599,
+   "draft_crew": 2,
+   "draft_hours": 4.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/springfree-trampoline-assembly/large-square-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 405.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/springfree-trampoline-assembly/large-square-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-vuly-thunder-2-trampoline",
+   "category": "trampoline",
+   "brand": "vuly",
+   "name": "Thunder 2 Trampoline",
+   "size_ft": null,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0350",
+   "draft_install_price": 599,
+   "draft_crew": 2,
+   "draft_hours": 4.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/vuly-outdoor-play-equipment-installation/thunder-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 385.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/vuly-outdoor-play-equipment-installation/thunder-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-jumpflex-flex-trampoline",
+   "category": "trampoline",
+   "brand": "jumpflex",
+   "name": "FLEX\u2122 Trampoline",
+   "size_ft": null,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0351",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/jumpflex-assembly/flex-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 295.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/jumpflex-assembly/flex-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-springfree-round-trampoline",
+   "category": "trampoline",
+   "brand": "springfree",
+   "name": "Round Trampoline",
+   "size_ft": null,
+   "shape": "round",
+   "type": "springless (flexible rods)",
+   "catalog_id": "PG-0352",
+   "draft_install_price": 599,
+   "draft_crew": 2,
+   "draft_hours": 4.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/springfree-trampoline-assembly/round-trampoline-assembly-09/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 365.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/springfree-trampoline-assembly/round-trampoline-assembly-09/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    },
+    {
+     "competitor": "HandyBuddy",
+     "price": 455.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/springfree-trampoline-assembly/jumbo-round-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-skywalker-round-signature-trampoline",
+   "category": "trampoline",
+   "brand": "skywalker",
+   "name": "Round Signature Trampoline",
+   "size_ft": null,
+   "shape": "round",
+   "type": null,
+   "catalog_id": "PG-0354",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/skywalker-trampolines-assembly/round-signature-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 195.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/skywalker-trampolines-assembly/round-signature-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-vuly-thunder-2-pro-trampoline",
+   "category": "trampoline",
+   "brand": "vuly",
+   "name": "Thunder 2 Pro Trampoline",
+   "size_ft": null,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0355",
+   "draft_install_price": 599,
+   "draft_crew": 2,
+   "draft_hours": 4.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/vuly-outdoor-play-equipment-installation/thunder-pro-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 565.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/vuly-outdoor-play-equipment-installation/thunder-pro-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-zupapa-saffun-trampoline",
+   "category": "trampoline",
+   "brand": "zupapa",
+   "name": "Saffun Trampoline",
+   "size_ft": null,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0356",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/zupapa-assembly/saffun-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 195.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/zupapa-assembly/saffun-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-agame-round-trampoline-with-enclosure",
+   "category": "trampoline",
+   "brand": "agame",
+   "name": "Round Trampoline With Enclosure",
+   "size_ft": null,
+   "shape": "round",
+   "type": null,
+   "catalog_id": "PG-0357",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/agame-installation/round-trampoline-with-enclosure-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 195.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/agame-installation/round-trampoline-with-enclosure-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-kangaroo-hoppers-round-trampoline-with-basketball-hoop",
+   "category": "trampoline",
+   "brand": "kangaroo-hoppers",
+   "name": "Round Trampoline with Basketball Hoop",
+   "size_ft": null,
+   "shape": "round",
+   "type": null,
+   "catalog_id": "PG-0358",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/kangaroo-hoppers-trampoline-assembly/round-trampoline-with-basketball-hoop-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 165.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/kangaroo-hoppers-trampoline-assembly/round-trampoline-with-basketball-hoop-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-vuly-ultra-2-trampoline",
+   "category": "trampoline",
+   "brand": "vuly",
+   "name": "Ultra 2 Trampoline",
+   "size_ft": null,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0359",
+   "draft_install_price": 599,
+   "draft_crew": 2,
+   "draft_hours": 4.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/vuly-outdoor-play-equipment-installation/ultra-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 295.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/vuly-outdoor-play-equipment-installation/ultra-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-vuly-lift2-trampoline",
+   "category": "trampoline",
+   "brand": "vuly",
+   "name": "Lift2 Trampoline",
+   "size_ft": null,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0360",
+   "draft_install_price": 599,
+   "draft_crew": 2,
+   "draft_hours": 4.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/vuly-outdoor-play-equipment-installation/lift2-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 325.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/vuly-outdoor-play-equipment-installation/lift2-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-upper-bounce-round-trampoline-set",
+   "category": "trampoline",
+   "brand": "upper-bounce",
+   "name": "Round Trampoline Set",
+   "size_ft": null,
+   "shape": "round",
+   "type": null,
+   "catalog_id": "PG-0361",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/upperbounce-assembly-service/round-trampoline-set-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 145.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/upperbounce-assembly-service/round-trampoline-set-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-jumpking-pro-series-rectangular-trampoline",
+   "category": "trampoline",
+   "brand": "jumpking",
+   "name": "Pro-Series Rectangular Trampoline",
+   "size_ft": null,
+   "shape": "rectangular",
+   "type": null,
+   "catalog_id": "PG-0362",
+   "draft_install_price": 509,
+   "draft_crew": 2,
+   "draft_hours": 3.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/jumpking-trampolines-assembly/pro-series-rectangular-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 305.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/jumpking-trampolines-assembly/pro-series-rectangular-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    },
+    {
+     "competitor": "HandyBuddy",
+     "price": 245.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/jumpking-trampolines-assembly/rectangular-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-renegade-fixed-height-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Renegade Fixed Height Basketball Goal",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0412",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/renegade-fixed-height-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 975.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/renegade-fixed-height-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-rollajam-portable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "RollaJam Portable Basketball Goal",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0413",
+   "draft_install_price": 349,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/rollajam-portable-basketball-goal-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 365.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/rollajam-portable-basketball-goal-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-rollasport-portable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "RollaSport Portable Basketball Goal",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0414",
+   "draft_install_price": 329,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/rollasport-portable-basketball-goal-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 345.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/rollasport-portable-basketball-goal-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-ruffneck-fixed-height-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "RuffNeck Fixed Height Basketball Goal",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0415",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/ruffneck-fixed-height-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 915.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/ruffneck-fixed-height-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-slam-in-ground-adjustable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Slam In-ground Adjustable Basketball Goal",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0416",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/slam-in-ground-adjustable-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 825.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/slam-in-ground-adjustable-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-sport-fixed-height-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Sport Fixed Height Basketball Goal",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0417",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/sport-fixed-height-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 645.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/sport-fixed-height-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-stainless-olympian-adjustable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Stainless Olympian\u2122 Adjustable Basketball Goal",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0418",
+   "draft_install_price": 1129,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/stainless-olympian-adjustable-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 1185.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/stainless-olympian-adjustable-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-storm-portable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Storm Portable Basketball Goal",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0419",
+   "draft_install_price": 419,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/storm-portable-basketball-goal-assembly-experts/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 435.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/storm-portable-basketball-goal-assembly-experts/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-tempest-portable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Tempest Portable Basketball Goal",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0420",
+   "draft_install_price": 549,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/tempest-portable-basketball-goal-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 575.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/tempest-portable-basketball-goal-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-thunder-portable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Thunder Portable Basketball Goal",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0421",
+   "draft_install_price": 419,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/thunder-portable-basketball-goal-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 435.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/thunder-portable-basketball-goal-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-titan-in-ground-adjustable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Titan\u2122 In Ground Adjustable Basketball Goal",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0422",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/titan-in-ground-adjustable-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 865.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/titan-in-ground-adjustable-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-tyrant-fixed-height-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Tyrant Fixed Height Basketball Goal",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0423",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/tyrant-fixed-height-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 1105.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/tyrant-fixed-height-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-vector",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "First Team Vector Series",
+   "mount": "direct burial",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": "fd-firstteam-vector",
+   "family": "Vector",
+   "backboard": "acrylic or tempered glass (by purchase option)",
+   "pole": "4 in square (from post cap; not stated as pole size)",
+   "aliases": [
+    "vector in ground adjustable",
+    "first team vector"
+   ],
+   "sources": [
+    "S-FT-VECTOR"
+   ],
+   "catalog_id": "PG-0424",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/vector-in-ground-adjustable-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 985.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/vector-in-ground-adjustable-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "manufacturer data",
+   "confidence": "high",
+   "last_checked": "2026-12-11",
+   "missing": [
+    "backboard_in",
+    "backboard_material"
+   ]
+  },
+  {
+   "id": "bb-first-team-omnichamp-outdoor-portable-basketball-hoop",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "OmniChamp Outdoor Portable Basketball Hoop",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0425",
+   "draft_install_price": 329,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/omnichamp-outdoor-portable-basketball-hoop-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 335.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/omnichamp-outdoor-portable-basketball-hoop-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-powerhouse-in-ground-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "PowerHouse\u2122 In-ground Basketball Goal",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0426",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/powerhouse-in-ground-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 735.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/powerhouse-in-ground-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-spalding-u-turn-in-ground-basketball-hoop",
+   "category": "basketball",
+   "brand": "spalding",
+   "name": "U-Turn In-Ground Basketball Hoop",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0427",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/spalding-basketball-hoop-assembly/u-turn-in-ground-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 735.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/spalding-basketball-hoop-assembly/u-turn-in-ground-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-lifetime-adjustable-bolt-down-basketball-hoop",
+   "category": "basketball",
+   "brand": "lifetime",
+   "name": "Adjustable Bolt-Down Basketball Hoop",
+   "mount": "bolt-down (anchor bolts in concrete)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": "fd-lifetime-boltdown",
+   "catalog_id": "PG-0428",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/lifetime-assembly-installation/adjustable-bolt-down-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 745.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/lifetime-assembly-installation/adjustable-bolt-down-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name from installer listings; footing from the maker's brand-wide instructions",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-lifetime-basketball-backboard-rim",
+   "category": "basketball",
+   "brand": "lifetime",
+   "name": "Basketball Backboard & Rim",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0429",
+   "draft_install_price": 299,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/lifetime-assembly-installation/basketball-backboard-and-rim-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 235.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/lifetime-assembly-installation/basketball-backboard-and-rim-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-brute-fixed-height-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Brute Fixed Height Basketball Goal",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0430",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/brute-fixed-height-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 1025.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/brute-fixed-height-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-champ-in-ground-adjustable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Champ In-ground Adjustable Basketball Goal",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0431",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/champ-in-ground-adjustable-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 645.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/champ-in-ground-adjustable-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-force-in-ground-adjustable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Force\u2122 In-ground Adjustable Basketball Goal",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0432",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/force-in-ground-adjustable-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 735.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/force-in-ground-adjustable-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-fury-portable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Fury Portable Basketball Goal",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0433",
+   "draft_install_price": 369,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/fury-portable-basketball-goal-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 385.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/fury-portable-basketball-goal-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-hurricane-triumph-portable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Hurricane\u2122 Triumph Portable Basketball Goal",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0434",
+   "draft_install_price": 549,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/hurricane-triumph-portable-basketball-goal-assembly-experts/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 575.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/hurricane-triumph-portable-basketball-goal-assembly-experts/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-hydrochamp-adjustable-poolside-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "HydroChamp Adjustable Poolside Basketball Goal",
+   "mount": "poolside",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0435",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/hydrochamp-adjustable-poolside-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 745.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/hydrochamp-adjustable-poolside-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-hydroshot-stainless-poolside-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "HydroShot Stainless Poolside Basketball Goal",
+   "mount": "poolside",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0436",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/hydroshot-stainless-poolside-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 865.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/hydroshot-stainless-poolside-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-hydrosport-poolside-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "HydroSport Poolside Basketball Goal",
+   "mount": "poolside",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0437",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/hydrosport-poolside-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 695.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/hydrosport-poolside-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-ironclad-in-ground-basketball-hoop",
+   "category": "basketball",
+   "brand": "ironclad",
+   "name": "In-Ground Basketball Hoop",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0438",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/ironclad-installation/in-ground-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 385.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/ironclad-installation/in-ground-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-jam-in-ground-adjustable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Jam In-ground Adjustable Basketball Goal",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0439",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/jam-in-ground-adjustable-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 735.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/jam-in-ground-adjustable-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-legacy-fixed-height-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Legacy\u2122 Fixed Height Basketball Goal",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0440",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/legacy-fixed-height-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 945.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/legacy-fixed-height-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-legend-fixed-height-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Legend Fixed Height Basketball Goal",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0441",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/legend-fixed-height-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 1055.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/legend-fixed-height-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-legend-jr-fixed-height-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Legend Jr. Fixed Height Basketball Goal",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0442",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/legend-jr-fixed-height-basketball-goal-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 995.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/legend-jr-fixed-height-basketball-goal-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-goalsetter-mvp-72in-glass-in-ground-basketball-hoop",
+   "category": "basketball",
+   "brand": "goalsetter",
+   "name": "MVP 72in Glass In-Ground Basketball Hoop",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": 72,
+   "backboard_material": "tempered glass",
+   "foundation": null,
+   "catalog_id": "PG-0443",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/goalsetter-installation/mvp-72in-glass-in-ground-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 545.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/goalsetter-installation/mvp-72in-glass-in-ground-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-olympian-in-ground-adjustable-basketball-hoop",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Olympian In-ground Adjustable Basketball Hoop",
+   "mount": "in-ground (anchor or direct burial not verified)",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0444",
+   "draft_install_price": 1079,
+   "draft_crew": 2,
+   "draft_hours": 3.0,
+   "visits": 2,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/olympian-in-ground-adjustable-basketball-hoop-installation/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 815.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/olympian-in-ground-adjustable-basketball-hoop-installation/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-omnijam-portable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "OmniJam Portable Basketball Goal",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0445",
+   "draft_install_price": 339,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/omnijam-portable-basketball-goal-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 355.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/omnijam-portable-basketball-goal-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-omnislam-portable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "OmniSlam Portable Basketball Goal",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0446",
+   "draft_install_price": 329,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/omnislam-portable-basketball-goal-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 345.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/omnislam-portable-basketball-goal-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-lifetime-poolside-basketball-hoop",
+   "category": "basketball",
+   "brand": "lifetime",
+   "name": "Poolside Basketball Hoop",
+   "mount": "poolside",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0447",
+   "draft_install_price": 299,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/lifetime-assembly-installation/poolside-basketball-hoop-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 135.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/lifetime-assembly-installation/poolside-basketball-hoop-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-first-team-rampage-portable-basketball-goal",
+   "category": "basketball",
+   "brand": "first-team",
+   "name": "Rampage Portable Basketball Goal",
+   "mount": "portable",
+   "backboard_in": null,
+   "backboard_material": null,
+   "foundation": null,
+   "catalog_id": "PG-0448",
+   "draft_install_price": 359,
+   "draft_crew": 1,
+   "draft_hours": 3.0,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/first-team-installation/rampage-portable-basketball-goal-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 375.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/first-team-installation/rampage-portable-basketball-goal-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "backboard_in",
+    "backboard_material",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-zupapa-double-frames-trampoline",
+   "category": "trampoline",
+   "brand": "zupapa",
+   "name": "Double Frames Trampoline",
+   "size_ft": null,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0449",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/zupapa-assembly/double-frames-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 285.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/zupapa-assembly/double-frames-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-sportspower-steelflex-round-trampoline",
+   "category": "trampoline",
+   "brand": "sportspower",
+   "name": "Steelflex Round Trampoline",
+   "size_ft": null,
+   "shape": "round",
+   "type": null,
+   "catalog_id": "PG-0450",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/sportspower-assembly/steelflex-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 155.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/sportspower-assembly/steelflex-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-avyna-round-pro-line-above-ground-trampoline",
+   "category": "trampoline",
+   "brand": "avyna",
+   "name": "Round Pro-Line Above Ground Trampoline",
+   "size_ft": null,
+   "shape": "round",
+   "type": null,
+   "catalog_id": "PG-0451",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/avyna-installation/round-pro-line-above-ground-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 235.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/avyna-installation/round-pro-line-above-ground-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-acon-air-10ft-round-trampoline",
+   "category": "trampoline",
+   "brand": "acon",
+   "name": "Air 10ft Round Trampoline",
+   "size_ft": 10,
+   "shape": "round",
+   "type": null,
+   "catalog_id": "PG-0452",
+   "draft_install_price": 499,
+   "draft_crew": 1,
+   "draft_hours": 4.2,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/acon-trampoline-assembly/air-10ft-round-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 515.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/acon-trampoline-assembly/air-10ft-round-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-skywalker-mini-trampoline",
+   "category": "trampoline",
+   "brand": "skywalker",
+   "name": "Mini Trampoline",
+   "size_ft": null,
+   "shape": "mini",
+   "type": null,
+   "catalog_id": "PG-0453",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/skywalker-trampolines-assembly/mini-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 145.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/skywalker-trampolines-assembly/mini-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-skywalker-rectangle-epic-trampoline",
+   "category": "trampoline",
+   "brand": "skywalker",
+   "name": "Rectangle Epic Trampoline",
+   "size_ft": null,
+   "shape": "rectangular",
+   "type": null,
+   "catalog_id": "PG-0454",
+   "draft_install_price": 509,
+   "draft_crew": 2,
+   "draft_hours": 3.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/skywalker-trampolines-assembly/rectangle-epic-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 265.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/skywalker-trampolines-assembly/rectangle-epic-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-skywalker-rectangle-olympic-sized-premium-trampoline",
+   "category": "trampoline",
+   "brand": "skywalker",
+   "name": "Rectangle Olympic-Sized Premium Trampoline",
+   "size_ft": null,
+   "shape": "rectangular",
+   "type": null,
+   "catalog_id": "PG-0455",
+   "draft_install_price": 509,
+   "draft_crew": 2,
+   "draft_hours": 3.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/skywalker-trampolines-assembly/rectangle-olympic-sized-premium-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 405.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/skywalker-trampolines-assembly/rectangle-olympic-sized-premium-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-upper-bounce-rectangular-trampoline-with-enclosure",
+   "category": "trampoline",
+   "brand": "upper-bounce",
+   "name": "Rectangular Trampoline With Enclosure",
+   "size_ft": null,
+   "shape": "rectangular",
+   "type": null,
+   "catalog_id": "PG-0456",
+   "draft_install_price": 509,
+   "draft_crew": 2,
+   "draft_hours": 3.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/upperbounce-assembly-service/rectangular-trampoline-with-enclosure-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 345.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/upperbounce-assembly-service/rectangular-trampoline-with-enclosure-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-skywalker-oval-trampoline-with-sports-net",
+   "category": "trampoline",
+   "brand": "skywalker",
+   "name": "Oval Trampoline with Sports Net",
+   "size_ft": null,
+   "shape": "oval",
+   "type": null,
+   "catalog_id": "PG-0457",
+   "draft_install_price": 459,
+   "draft_crew": 2,
+   "draft_hours": 2.9,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/skywalker-trampolines-assembly/oval-trampoline-with-sports-net-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 165.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/skywalker-trampolines-assembly/oval-trampoline-with-sports-net-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-upper-bounce-pumpkin-shaped-trampoline-set-with-enclosure",
+   "category": "trampoline",
+   "brand": "upper-bounce",
+   "name": "Pumpkin-Shaped Trampoline Set with Enclosure",
+   "size_ft": null,
+   "shape": "other",
+   "type": null,
+   "catalog_id": "PG-0458",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/upperbounce-assembly-service/pumpkin-shaped-trampoline-set-with-enclosure-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 175.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/upperbounce-assembly-service/pumpkin-shaped-trampoline-set-with-enclosure-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-calmmax-round-trampoline-for-kids",
+   "category": "trampoline",
+   "brand": "calmmax",
+   "name": "Round Trampoline for Kids",
+   "size_ft": null,
+   "shape": "round",
+   "type": null,
+   "catalog_id": "PG-0459",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/calmmax-assembly/round-trampoline-for-kids-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 225.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/calmmax-assembly/round-trampoline-for-kids-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-skywalker-square-trampoline",
+   "category": "trampoline",
+   "brand": "skywalker",
+   "name": "Square Trampoline",
+   "size_ft": null,
+   "shape": "square",
+   "type": null,
+   "catalog_id": "PG-0460",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/skywalker-trampolines-assembly/square-trampoline-assembly-02/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 180.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/skywalker-trampolines-assembly/square-trampoline-assembly-02/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-spacejump-astro-trampoline",
+   "category": "trampoline",
+   "brand": "spacejump",
+   "name": "Astro Trampoline",
+   "size_ft": null,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0461",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/spacejump-trampoline-assembly/astro-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 205.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/spacejump-trampoline-assembly/astro-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-vuly-flair-trampoline",
+   "category": "trampoline",
+   "brand": "vuly",
+   "name": "Flair Trampoline",
+   "size_ft": null,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0462",
+   "draft_install_price": 599,
+   "draft_crew": 2,
+   "draft_hours": 4.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/vuly-outdoor-play-equipment-installation/flair-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 265.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/vuly-outdoor-play-equipment-installation/flair-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-vuly-junior-trampoline",
+   "category": "trampoline",
+   "brand": "vuly",
+   "name": "Junior Trampoline",
+   "size_ft": null,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0463",
+   "draft_install_price": 599,
+   "draft_crew": 2,
+   "draft_hours": 4.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/vuly-outdoor-play-equipment-installation/junior-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 185.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/vuly-outdoor-play-equipment-installation/junior-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-spacejump-lunar-8ft-trampoline",
+   "category": "trampoline",
+   "brand": "spacejump",
+   "name": "Lunar 8ft Trampoline",
+   "size_ft": 8,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0464",
+   "draft_install_price": 319,
+   "draft_crew": 1,
+   "draft_hours": 3.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/spacejump-trampoline-assembly/lunar-8ft-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 175.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/spacejump-trampoline-assembly/lunar-8ft-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-plum-magnitude-trampoline-with-safety-enclosure",
+   "category": "trampoline",
+   "brand": "plum",
+   "name": "Magnitude Trampoline with Safety Enclosure",
+   "size_ft": null,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0465",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/plum-assembly/expert-magnitude-trampoline-with-safety-enclosure-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 220.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/plum-assembly/expert-magnitude-trampoline-with-safety-enclosure-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-sportspower-my-first-trampoline",
+   "category": "trampoline",
+   "brand": "sportspower",
+   "name": "My First Trampoline",
+   "size_ft": null,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0466",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/sportspower-assembly/my-first-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 125.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/sportspower-assembly/my-first-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-spacejump-nova-trampoline",
+   "category": "trampoline",
+   "brand": "spacejump",
+   "name": "Nova Trampoline",
+   "size_ft": null,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0467",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/spacejump-trampoline-assembly/nova-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 165.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/spacejump-trampoline-assembly/nova-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-galactic-xtreme-outdoor-rectangle-trampoline-with-net-enclosure",
+   "category": "trampoline",
+   "brand": "galactic-xtreme",
+   "name": "Outdoor Rectangle Trampoline with Net Enclosure",
+   "size_ft": null,
+   "shape": "rectangular",
+   "type": null,
+   "catalog_id": "PG-0468",
+   "draft_install_price": 519,
+   "draft_crew": 2,
+   "draft_hours": 3.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/galactic-xtreme/outdoor-rectangle-trampoline-with-net-enclosure-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 545.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/galactic-xtreme/outdoor-rectangle-trampoline-with-net-enclosure-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-skywalker-rectangular-signature-trampoline",
+   "category": "trampoline",
+   "brand": "skywalker",
+   "name": "Rectangular Signature Trampoline",
+   "size_ft": null,
+   "shape": "rectangular",
+   "type": null,
+   "catalog_id": "PG-0469",
+   "draft_install_price": 509,
+   "draft_crew": 2,
+   "draft_hours": 3.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/skywalker-trampolines-assembly/rectangular-signature-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 285.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/skywalker-trampolines-assembly/rectangular-signature-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-skywalker-round-epic-series-trampoline",
+   "category": "trampoline",
+   "brand": "skywalker",
+   "name": "Round Epic Series Trampoline",
+   "size_ft": null,
+   "shape": "round",
+   "type": null,
+   "catalog_id": "PG-0470",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/skywalker-trampolines-assembly/round-epic-series-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 245.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/skywalker-trampolines-assembly/round-epic-series-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-merax-round-trampoline",
+   "category": "trampoline",
+   "brand": "merax",
+   "name": "Round Trampoline",
+   "size_ft": null,
+   "shape": "round",
+   "type": null,
+   "catalog_id": "PG-0471",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/merax-assembly/round-trampoline-assembly-04/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 175.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/merax-assembly/round-trampoline-assembly-04/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-jumpking-round-trampoline",
+   "category": "trampoline",
+   "brand": "jumpking",
+   "name": "Round Trampoline",
+   "size_ft": null,
+   "shape": "round",
+   "type": null,
+   "catalog_id": "PG-0597",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/jumpking-trampolines-assembly/round-trampoline-assembly-06/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 245.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/jumpking-trampolines-assembly/round-trampoline-assembly-06/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-upper-bounce-square-trampoline-set",
+   "category": "trampoline",
+   "brand": "upper-bounce",
+   "name": "Square Trampoline Set",
+   "size_ft": null,
+   "shape": "square",
+   "type": null,
+   "catalog_id": "PG-0598",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/upperbounce-assembly-service/square-trampoline-set-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 195.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/upperbounce-assembly-service/square-trampoline-set-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-sportspower-steelflex-square-trampoline",
+   "category": "trampoline",
+   "brand": "sportspower",
+   "name": "Steelflex Square Trampoline",
+   "size_ft": null,
+   "shape": "square",
+   "type": null,
+   "catalog_id": "PG-0599",
+   "draft_install_price": 389,
+   "draft_crew": 1,
+   "draft_hours": 4.8,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/sportpower/steelflex-square-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 205.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/sportpower/steelflex-square-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "tr-vuly-ultra-2-pro-trampoline",
+   "category": "trampoline",
+   "brand": "vuly",
+   "name": "Ultra 2 Pro Trampoline",
+   "size_ft": null,
+   "shape": null,
+   "type": null,
+   "catalog_id": "PG-0600",
+   "draft_install_price": 599,
+   "draft_crew": 2,
+   "draft_hours": 4.4,
+   "visits": 1,
+   "listing_url": "https://www.handybuddy.com/services/vuly-outdoor-play-equipment-installation/ultra-2-pro-trampoline-assembly/",
+   "market_install": [
+    {
+     "competitor": "HandyBuddy",
+     "price": 325.95,
+     "type": "starting_at",
+     "url": "https://www.handybuddy.com/services/vuly-outdoor-play-equipment-installation/ultra-2-pro-trampoline-assembly/",
+     "date": "2026-12-10",
+     "source": "S-HB-CATALOG"
+    }
+   ],
+   "data_basis": "name and category from installer listings; specs not yet verified",
+   "confidence": "low",
+   "last_checked": "2026-12-11",
+   "sources": [],
+   "missing": [
+    "size_ft",
+    "shape",
+    "model_number",
+    "manufacturer specs",
+    "manual"
+   ]
+  },
+  {
+   "id": "bb-goalsetter-contender",
+   "brand": "goalsetter",
+   "family": "Signature Series",
+   "name": "Goalsetter Contender (Signature Series)",
+   "category": "basketball",
+   "mount": "in-ground anchor",
+   "backboard": "36 x 54 in",
+   "backboard_in": 54,
+   "pole": "4 x 4 in",
+   "foundation": "fd-goalsetter-signature",
+   "aliases": [
+    "goalsetter contender 54"
+   ],
+   "sources": [
+    "S-GS-SIG"
+   ],
+   "data_basis": "manufacturer data",
+   "confidence": "high",
+   "last_checked": "2026-12-11",
+   "market_install": [],
+   "missing": [
+    "model_number",
+    "price observation"
+   ]
+  },
+  {
+   "id": "bb-goalsetter-champion",
+   "brand": "goalsetter",
+   "family": "Signature Series",
+   "name": "Goalsetter Champion (Signature Series)",
+   "category": "basketball",
+   "mount": "in-ground anchor",
+   "backboard": "32 x 48 in",
+   "backboard_in": 48,
+   "pole": "4 x 4 in",
+   "foundation": "fd-goalsetter-signature",
+   "aliases": [
+    "goalsetter champion 48"
+   ],
+   "sources": [
+    "S-GS-SIG"
+   ],
+   "data_basis": "manufacturer data",
+   "confidence": "high",
+   "last_checked": "2026-12-11",
+   "market_install": [],
+   "missing": [
+    "model_number",
+    "price observation"
+   ]
+  }
+ ]
+}

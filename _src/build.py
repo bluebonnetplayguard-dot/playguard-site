@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import *
 from icons import icon
 from art import page_art
-import content_services, content_areas, content_main, content_more
+import content_services, content_areas, content_main, content_more, content_equipment
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, ".."))
@@ -82,7 +82,7 @@ def footer():
 {f'<p><a href="{CFG["facebook_url"]}" rel="noopener">Facebook</a></p>' if CFG.get("facebook_url") else ""}</div>
 {col("Playgrounds", [("/services/playground-installation/","Playground installation"),("/services/playground-inspections/","Safety inspections"),("/services/hic-impact-testing/","HIC impact testing"),("/services/playground-surfacing/","Surfacing"),("/services/playground-repairs/","Repairs and removal"),("/services/expert-witness/","Litigation support"),("/commercial/","Commercial and contractors")])}
 {col("Assembly", [("/services/playset-assembly/","Playsets and swing sets"),("/services/gazebo-assembly/","Gazebos and pergolas"),("/services/shed-assembly/","Sheds"),("/services/basketball-goal-installation/","Basketball goals"),("/services/trampoline-assembly/","Trampolines"),("/services/fitness-equipment-assembly/","Fitness equipment"),("/services/furniture-assembly/","Furniture")])}
-{col("Company", [("/about/","About"),("/credentials/","Credentials"),("/projects/","Project gallery"),("/service-areas/","Service areas"),("/resources/","Resources"),("/partners/","Partnerships"),("/contact/","Contact"),("/instant-quote/","Request a quote")])}
+{col("Equipment guides", [("/basketball-goals/","Basketball goal guide"),("/basketball-goals/foundation-requirements/","Goal footing specs"),("/trampolines/","Trampoline guide"),("/trampolines/space-and-clearance/","Trampoline space guide")]) + chr(10) if content_equipment.ENABLED else ""}{col("Company", [("/about/","About"),("/credentials/","Credentials"),("/projects/","Project gallery"),("/service-areas/","Service areas"),("/resources/","Resources"),("/partners/","Partnerships"),("/contact/","Contact"),("/instant-quote/","Request a quote")])}
 </div><div class="foot-bottom"><span>© 2026 {NAME}. Independent installer: not affiliated with any retailer or manufacturer named on this site unless stated.</span><span><a href="/privacy/">Privacy and accessibility</a> · <a href="/sitemap.xml">Sitemap</a></span></div></div></footer>
 <div class="mobile-cta"><a class="btn btn-navy" href="tel:{TEL}">{icon("phone")}Call</a><a class="btn" href="/instant-quote/">Get a quote</a></div>"""
 
@@ -109,14 +109,15 @@ def page(p):
         ga = f'<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{g}");</script>'
     robots = '<meta name="robots" content="noindex">' if p.get("noindex") else '<meta name="robots" content="index,follow,max-image-preview:large">'
     main = p["body"] if p.get("home") else phero(p) + p["body"]
+    extra_head = (p.get("head") or "").replace("{VER}", VER); extra_js = (p.get("scripts") or "").replace("{VER}", VER)
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(p["title"])}</title><meta name="description" content="{esc(p["desc"])}">{robots}<link rel="canonical" href="{canon}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{BRAND}"><meta property="og:title" content="{esc(p["title"])}"><meta property="og:description" content="{esc(p["desc"])}"><meta property="og:url" content="{canon}"><meta property="og:image" content="{SITE}/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b1b46">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32"><link rel="icon" href="/assets/favicon.png" sizes="192x192"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/site.css?v={VER}">
-<script>document.documentElement.classList.add("js")</script>{ga}{ld}</head>
-<body>{header(path)}<main id="main">{main}</main>{footer()}<script src="/assets/site.js?v={VER}" defer></script></body></html>"""
+<script>document.documentElement.classList.add("js")</script>{extra_head}{ga}{ld}</head>
+<body>{header(path)}<main id="main">{main}</main>{footer()}<script src="/assets/site.js?v={VER}" defer></script>{extra_js}</body></html>"""
 
 REDIRECTS = {
  "/installations/": "/services/playground-installation/", "/installations/residential/": "/services/playset-assembly/",
@@ -152,7 +153,15 @@ def main():
     pages = ([content_main.home(), content_main.services_hub(), content_main.commercial(), content_main.capabilities(), content_main.partners(), content_main.retailer()]
              + content_services.PAGES + content_areas.AREA_PAGES
              + [content_more.resources_hub()] + content_more.ARTICLES
-             + [content_more.standards_faq(), content_more.about(), content_more.credentials(), content_more.projects(), content_more.contact(), content_more.quote(), content_more.privacy(), content_more.notfound()])
+             + [content_more.standards_faq(), content_more.about(), content_more.credentials(), content_more.projects(), content_more.contact(), content_more.quote(), content_more.privacy(), content_more.notfound()]
+             + content_equipment.build())
+    if content_equipment.ENABLED:  # point the two existing service pages at the new guides (URLs unchanged)
+        for p in pages:
+            if p["path"] in ("/services/basketball-goal-installation/", "/services/trampoline-assembly/"):
+                hoop = "basketball" in p["path"]
+                links = ([("/basketball-goals/", "Search basketball goals by brand and model"), ("/basketball-goals/foundation-requirements/", "Footing requirements by manufacturer"), ("/basketball-goals/installation-cost-houston/", "Installation cost in Houston")] if hoop else
+                         [("/trampolines/", "Search trampolines by brand and size"), ("/trampolines/space-and-clearance/", "How much space a trampoline needs"), ("/trampolines/assembly-cost-houston/", "Assembly cost in Houston")])
+                p["body"] = p["body"].replace('<section class="sec cream">', section(tiles([(h, "book", t, "Guide") for h, t in links]), head=("Guides", "Before you buy or book")) + '<section class="sec cream">', 1)
     # clean previous build output (keep source, git and media)
     keep = {".git", ".gitattributes", "_src", "CNAME", "assets", ".nojekyll", "README.md"}
     for n in os.listdir(OUT):
@@ -160,7 +169,7 @@ def main():
         fp = os.path.join(OUT, n)
         shutil.rmtree(fp) if os.path.isdir(fp) else os.remove(fp)
     os.makedirs(os.path.join(OUT, "assets", "fonts"), exist_ok=True)
-    for f in ("site.css", "site.js"): shutil.copy(os.path.join(HERE, "static", f), os.path.join(OUT, "assets", f))
+    for f in ("site.css", "site.js") + (("equipment.css", "equip-search.js") if content_equipment.ENABLED else ()): shutil.copy(os.path.join(HERE, "static", f), os.path.join(OUT, "assets", f))
     for f in os.listdir(os.path.join(HERE, "static", "fonts")): shutil.copy(os.path.join(HERE, "static", "fonts", f), os.path.join(OUT, "assets", "fonts", f))
     paths = set()
     for p in pages:
@@ -170,6 +179,8 @@ def main():
         assert old not in paths, old
         assert new in paths, new
         write(old, redirect_html(new))
+    for ap, text in content_equipment.ASSETS.items():
+        fp = os.path.join(OUT, ap.lstrip("/")); os.makedirs(os.path.dirname(fp), exist_ok=True); open(fp, "w", encoding="utf-8").write(text)
     open(os.path.join(OUT, "CNAME"), "w").write(SITE.replace("https://", "") + "\n")
     # sitemap
     urls = [p["path"] for p in pages if not p.get("noindex")]

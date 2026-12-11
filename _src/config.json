@@ -28,5 +28,8 @@
   "form_endpoint": "",
   "_form_note": "Leave form_endpoint empty to have forms open the visitor's email with the request filled in. To receive submissions directly, paste a form service URL here (for example a Zapier Catch Hook or Formspree URL) and rebuild.",
   "ga4_id": "",
+  "equipment_verticals": true,
+  "equipment_pricing": "draft",
+  "_equipment_note": "equipment_verticals true builds the basketball goal and trampoline hubs. equipment_pricing: hidden (no prices), draft (prices with a Draft badge, pages noindex, for review), approved (prices public).",
   "_ga4_note": "Optional Google Analytics 4 measurement ID (G-XXXXXXX). Leave empty for no analytics."
 }
