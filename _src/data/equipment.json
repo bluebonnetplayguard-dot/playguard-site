@@ -1,6 +1,1060 @@
 {
  "generated": "2026-12-11",
- "version": 1,
+ "version": 2,
+ "sellable": [
+  {
+   "sku": "goalrilla-dc72e1",
+   "brand": "goalrilla",
+   "name": "Goalrilla DC72E1",
+   "category": "basketball",
+   "backboard_in": 72,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 3749.95,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 3749.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "goalrilla-cv72s",
+   "brand": "goalrilla",
+   "name": "Goalrilla CV72S",
+   "category": "basketball",
+   "backboard_in": 72,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 3949.95,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 3949.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "goalrilla-cv72",
+   "brand": "goalrilla",
+   "name": "Goalrilla CV72",
+   "category": "basketball",
+   "backboard_in": 72,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 3199.95,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 3199.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "goalrilla-cv60s",
+   "brand": "goalrilla",
+   "name": "Goalrilla CV60S",
+   "category": "basketball",
+   "backboard_in": 60,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 3599.95,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 3599.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "goalrilla-cv60t",
+   "brand": "goalrilla",
+   "name": "Goalrilla CV60T",
+   "category": "basketball",
+   "backboard_in": 60,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 2999.95,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 2999.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "goalrilla-cv60",
+   "brand": "goalrilla",
+   "name": "Goalrilla CV60",
+   "category": "basketball",
+   "backboard_in": 60,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 2849.95,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 2849.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "goalrilla-cv54",
+   "brand": "goalrilla",
+   "name": "Goalrilla CV54",
+   "category": "basketball",
+   "backboard_in": 54,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 2449.95,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 2449.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "goalrilla-ft72-glass",
+   "brand": "goalrilla",
+   "name": "Goalrilla FT72 (tempered glass)",
+   "category": "basketball",
+   "backboard_in": 72,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 2549.95,
+     "was": 2849.95,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 2549.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "goalrilla-ft72-perf",
+   "brand": "goalrilla",
+   "name": "Goalrilla FT72 (perforated steel)",
+   "category": "basketball",
+   "backboard_in": 72,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 2949.95,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 2949.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "goalrilla-ft60",
+   "brand": "goalrilla",
+   "name": "Goalrilla FT60",
+   "category": "basketball",
+   "backboard_in": 60,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 2349.95,
+     "was": 2649.95,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 2349.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "goalrilla-ft54",
+   "brand": "goalrilla",
+   "name": "Goalrilla FT54",
+   "category": "basketball",
+   "backboard_in": 54,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 1999.95,
+     "was": 2299.95,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 1999.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "goalrilla-gs72c",
+   "brand": "goalrilla",
+   "name": "Goalrilla GS72C",
+   "category": "basketball",
+   "backboard_in": 72,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 2399.95,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 2399.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "goalrilla-gs60c",
+   "brand": "goalrilla",
+   "name": "Goalrilla GS60C",
+   "category": "basketball",
+   "backboard_in": 60,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 2049.95,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 2049.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "goalrilla-gs54c",
+   "brand": "goalrilla",
+   "name": "Goalrilla GS54C",
+   "category": "basketball",
+   "backboard_in": 54,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 1749.95,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 1749.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "goaliath-ignite-60",
+   "brand": "goaliath",
+   "name": "Goaliath Ignite 60 in",
+   "category": "basketball",
+   "backboard_in": 60,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 949.95,
+     "was": 1899.95,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 949.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "goaliath-prodigy-54",
+   "brand": "goaliath",
+   "name": "Goaliath Prodigy 54 in",
+   "category": "basketball",
+   "backboard_in": 54,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 749.95,
+     "was": 1599.95,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 749.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "goaliath-gotek-54",
+   "brand": "goaliath",
+   "name": "Goaliath GoTek 54 in",
+   "category": "basketball",
+   "backboard_in": 54,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 574.95,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 574.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "silverback-sb60-ghost",
+   "brand": "silverback",
+   "name": "Silverback SB60 Ghost",
+   "category": "basketball",
+   "backboard_in": 60,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 1199.95,
+     "was": 1399.95,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 1199.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "silverback-sb60",
+   "brand": "silverback",
+   "name": "Silverback SB60",
+   "category": "basketball",
+   "backboard_in": 60,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 1099.95,
+     "was": 1299.95,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 1099.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "silverback-sb54",
+   "brand": "silverback",
+   "name": "Silverback SB54",
+   "category": "basketball",
+   "backboard_in": 54,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 969.95,
+     "was": 1169.95,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 969.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "silverback-sbx60",
+   "brand": "silverback",
+   "name": "Silverback SBX 60",
+   "category": "basketball",
+   "backboard_in": 60,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 874.95,
+     "was": 1274.95,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 874.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "silverback-sb54ig",
+   "brand": "silverback",
+   "name": "Silverback SB54iG",
+   "category": "basketball",
+   "backboard_in": 54,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 869.95,
+     "was": 1069.95,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 869.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "silverback-nxt60",
+   "brand": "silverback",
+   "name": "Silverback NXT 60 In-Ground",
+   "category": "basketball",
+   "backboard_in": 60,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 769.95,
+     "was": 859.95,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 769.95,
+   "retail_n": 1
+  },
+  {
+   "sku": "silverback-nxt54",
+   "brand": "silverback",
+   "name": "Silverback NXT 54 In-Ground",
+   "category": "basketball",
+   "backboard_in": 54,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 569.95,
+     "was": 599.95,
+     "seller": "maker store",
+     "source": "S-GR-STORE",
+     "date": "2026-12-11"
+    },
+    {
+     "price": 569.99,
+     "was": 599.99,
+     "seller": "Academy",
+     "source": "S-ACAD-NXT54",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 569.97,
+   "retail_n": 2
+  },
+  {
+   "sku": "silverback-sbx54",
+   "brand": "silverback",
+   "name": "Silverback SBX 54 in In-Ground",
+   "category": "basketball",
+   "backboard_in": 54,
+   "mount": "in-ground anchor kit",
+   "retail_obs": [
+    {
+     "price": 516.88,
+     "was": 569.95,
+     "seller": "Walmart.com",
+     "source": "S-WM-SBX54",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 516.88,
+   "retail_n": 1
+  },
+  {
+   "sku": "sf-jumbo-square",
+   "brand": "springfree",
+   "name": "Springfree Jumbo Square (13 x 13 ft)",
+   "category": "trampoline",
+   "size_ft": "13x13",
+   "shape": "square",
+   "type": "springless (flexible rods)",
+   "retail_obs": [
+    {
+     "price": 1899,
+     "was": 2499,
+     "seller": "maker store",
+     "source": "S-SF-STORE",
+     "date": "2026-12-10"
+    }
+   ],
+   "retail_avg": 1899.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "sf-jumbo-round",
+   "brand": "springfree",
+   "name": "Springfree Jumbo Round (13 ft)",
+   "category": "trampoline",
+   "size_ft": "13",
+   "shape": "round",
+   "type": "springless (flexible rods)",
+   "retail_obs": [
+    {
+     "price": 2299,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-SF-STORE",
+     "date": "2026-12-10"
+    }
+   ],
+   "retail_avg": 2299.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "sf-jumbo-oval",
+   "brand": "springfree",
+   "name": "Springfree Jumbo Oval (12 x 19 ft)",
+   "category": "trampoline",
+   "size_ft": "12x19",
+   "shape": "oval",
+   "type": "springless (flexible rods)",
+   "retail_obs": [
+    {
+     "price": 2999,
+     "was": 3999,
+     "seller": "maker store",
+     "source": "S-SF-STORE",
+     "date": "2026-12-10"
+    }
+   ],
+   "retail_avg": 2999.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "sf-large-oval",
+   "brand": "springfree",
+   "name": "Springfree Large Oval (8 x 13 ft)",
+   "category": "trampoline",
+   "size_ft": "8x13",
+   "shape": "oval",
+   "type": "springless (flexible rods)",
+   "retail_obs": [
+    {
+     "price": 1499,
+     "was": 1849,
+     "seller": "maker store",
+     "source": "S-SF-STORE",
+     "date": "2026-12-10"
+    }
+   ],
+   "retail_avg": 1499.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "sf-large-square",
+   "brand": "springfree",
+   "name": "Springfree Large Square (11 x 11 ft)",
+   "category": "trampoline",
+   "size_ft": "11x11",
+   "shape": "square",
+   "type": "springless (flexible rods)",
+   "retail_obs": [
+    {
+     "price": 1599,
+     "was": 1999,
+     "seller": "maker store",
+     "source": "S-SF-STORE",
+     "date": "2026-12-10"
+    }
+   ],
+   "retail_avg": 1599.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "sf-medium-oval",
+   "brand": "springfree",
+   "name": "Springfree Medium Oval (8 x 11 ft)",
+   "category": "trampoline",
+   "size_ft": "8x11",
+   "shape": "oval",
+   "type": "springless (flexible rods)",
+   "retail_obs": [
+    {
+     "price": 1399,
+     "was": 1649,
+     "seller": "maker store",
+     "source": "S-SF-STORE",
+     "date": "2026-12-10"
+    }
+   ],
+   "retail_avg": 1399.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "sf-medium-round",
+   "brand": "springfree",
+   "name": "Springfree Medium Round (10 ft)",
+   "category": "trampoline",
+   "size_ft": "10",
+   "shape": "round",
+   "type": "springless (flexible rods)",
+   "retail_obs": [
+    {
+     "price": 1399,
+     "was": 1649,
+     "seller": "maker store",
+     "source": "S-SF-STORE",
+     "date": "2026-12-10"
+    }
+   ],
+   "retail_avg": 1399.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "sf-compact-oval",
+   "brand": "springfree",
+   "name": "Springfree Compact Oval (6 x 9 ft)",
+   "category": "trampoline",
+   "size_ft": "6x9",
+   "shape": "oval",
+   "type": "springless (flexible rods)",
+   "retail_obs": [
+    {
+     "price": 999,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-SF-STORE",
+     "date": "2026-12-10"
+    }
+   ],
+   "retail_avg": 999.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "sf-compact-round",
+   "brand": "springfree",
+   "name": "Springfree Compact Round (8 ft)",
+   "category": "trampoline",
+   "size_ft": "8",
+   "shape": "round",
+   "type": "springless (flexible rods)",
+   "retail_obs": [
+    {
+     "price": 1249,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-SF-STORE",
+     "date": "2026-12-10"
+    }
+   ],
+   "retail_avg": 1249.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "sf-mini-round",
+   "brand": "springfree",
+   "name": "Springfree Mini Round (6 ft)",
+   "category": "trampoline",
+   "size_ft": "6",
+   "shape": "round",
+   "type": "springless (flexible rods)",
+   "retail_obs": [
+    {
+     "price": 849,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-SF-STORE",
+     "date": "2026-12-10"
+    }
+   ],
+   "retail_avg": 849.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "acon-x-17",
+   "brand": "acon",
+   "name": "ACON X 17 ft Rectangular with Net and Ladder",
+   "category": "trampoline",
+   "size_ft": "17",
+   "shape": "rectangular",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 3599,
+     "was": 3999,
+     "seller": "maker store",
+     "source": "S-ACON-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 3599.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "acon-16-hd",
+   "brand": "acon",
+   "name": "ACON 16 HD Rectangular with Net and Ladder",
+   "category": "trampoline",
+   "size_ft": "16",
+   "shape": "rectangular",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 2199,
+     "was": 2798,
+     "seller": "maker store",
+     "source": "S-ACON-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 2199.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "acon-13-hd",
+   "brand": "acon",
+   "name": "ACON 13 HD Rectangular with Net and Ladder",
+   "category": "trampoline",
+   "size_ft": "13",
+   "shape": "rectangular",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 1899,
+     "was": 2088,
+     "seller": "maker store",
+     "source": "S-ACON-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 1899.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "acon-air-15",
+   "brand": "acon",
+   "name": "ACON Air 15 ft Round GEN 2.0 with Net and Ladder",
+   "category": "trampoline",
+   "size_ft": "15",
+   "shape": "round",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 1499,
+     "was": 1887,
+     "seller": "maker store",
+     "source": "S-ACON-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 1499.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "sky-sig-15x9-rect",
+   "brand": "skywalker",
+   "name": "Skywalker Signature 15 x 9 ft Rectangle with Enclosure",
+   "category": "trampoline",
+   "size_ft": "15x9",
+   "shape": "rectangular",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 799.99,
+     "was": 999.99,
+     "seller": "maker store",
+     "source": "S-SKY-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 799.99,
+   "retail_n": 1
+  },
+  {
+   "sku": "sky-sig-14x8-rect",
+   "brand": "skywalker",
+   "name": "Skywalker Signature 14 x 8 ft Rectangle with Enclosure",
+   "category": "trampoline",
+   "size_ft": "14x8",
+   "shape": "rectangular",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 599.99,
+     "was": 999.99,
+     "seller": "maker store",
+     "source": "S-SKY-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 599.99,
+   "retail_n": 1
+  },
+  {
+   "sku": "sky-classic-15-round",
+   "brand": "skywalker",
+   "name": "Skywalker Classic 15 ft Round with Enclosure",
+   "category": "trampoline",
+   "size_ft": "15",
+   "shape": "round",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 479.0,
+     "was": 569.0,
+     "seller": "maker store",
+     "source": "S-SKY-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 479.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "sky-classic-15-square",
+   "brand": "skywalker",
+   "name": "Skywalker Classic 15 ft Square with Enclosure",
+   "category": "trampoline",
+   "size_ft": "15",
+   "shape": "square",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 799.99,
+     "was": 899.99,
+     "seller": "maker store",
+     "source": "S-SKY-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 799.99,
+   "retail_n": 1
+  },
+  {
+   "sku": "sky-classic-17-oval",
+   "brand": "skywalker",
+   "name": "Skywalker Classic 17 ft Oval with Enclosure",
+   "category": "trampoline",
+   "size_ft": "17",
+   "shape": "oval",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 730.0,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-SKY-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 730.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "sky-epic-14-round",
+   "brand": "skywalker",
+   "name": "Skywalker Epic 14 ft Round with Flex Rod Enclosure",
+   "category": "trampoline",
+   "size_ft": "14",
+   "shape": "round",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 569.99,
+     "was": 999.0,
+     "seller": "maker store",
+     "source": "S-SKY-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 569.99,
+   "retail_n": 1
+  },
+  {
+   "sku": "sky-epic-16-round",
+   "brand": "skywalker",
+   "name": "Skywalker Epic 16 ft Round with Flex Rod Enclosure",
+   "category": "trampoline",
+   "size_ft": "16",
+   "shape": "round",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 819.99,
+     "was": 980.0,
+     "seller": "maker store",
+     "source": "S-SKY-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 819.99,
+   "retail_n": 1
+  },
+  {
+   "sku": "sky-sig-12-round",
+   "brand": "skywalker",
+   "name": "Skywalker Signature 12 ft Round with Enclosure",
+   "category": "trampoline",
+   "size_ft": "12",
+   "shape": "round",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 524.0,
+     "was": 599.0,
+     "seller": "maker store",
+     "source": "S-SKY-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 524.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "sky-sig-15-round",
+   "brand": "skywalker",
+   "name": "Skywalker Signature 15 ft Round with Enclosure",
+   "category": "trampoline",
+   "size_ft": "15",
+   "shape": "round",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 649.99,
+     "was": 849.99,
+     "seller": "maker store",
+     "source": "S-SKY-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 649.99,
+   "retail_n": 1
+  },
+  {
+   "sku": "sky-classic-12-round",
+   "brand": "skywalker",
+   "name": "Skywalker Classic 12 ft Round with Enclosure",
+   "category": "trampoline",
+   "size_ft": "12",
+   "shape": "round",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 249.99,
+     "was": 449.99,
+     "seller": "maker store",
+     "source": "S-SKY-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 249.99,
+   "retail_n": 1
+  },
+  {
+   "sku": "sky-classic-8-round",
+   "brand": "skywalker",
+   "name": "Skywalker Classic 8 ft Round with Enclosure",
+   "category": "trampoline",
+   "size_ft": "8",
+   "shape": "round",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 249.99,
+     "was": null,
+     "seller": "maker store",
+     "source": "S-SKY-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 249.99,
+   "retail_n": 1
+  },
+  {
+   "sku": "sky-14-round-blue",
+   "brand": "skywalker",
+   "name": "Skywalker 14 ft Round with Enclosure and Wind Stakes",
+   "category": "trampoline",
+   "size_ft": "14",
+   "shape": "round",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 339.0,
+     "was": 349.0,
+     "seller": "maker store",
+     "source": "S-SKY-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 339.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "sky-premium-16-round",
+   "brand": "skywalker",
+   "name": "Skywalker Premium 16 ft Round with Flex Rod Enclosure (Made in USA)",
+   "category": "trampoline",
+   "size_ft": "16",
+   "shape": "round",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 1499.0,
+     "was": 1999.0,
+     "seller": "maker store",
+     "source": "S-SKY-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 1499.0,
+   "retail_n": 1
+  },
+  {
+   "sku": "sky-premium-15-square",
+   "brand": "skywalker",
+   "name": "Skywalker Premium 15 ft Square with Flex Rod Enclosure",
+   "category": "trampoline",
+   "size_ft": "15",
+   "shape": "square",
+   "type": "spring",
+   "retail_obs": [
+    {
+     "price": 2700.0,
+     "was": 4320.0,
+     "seller": "maker store",
+     "source": "S-SKY-STORE",
+     "date": "2026-12-11"
+    }
+   ],
+   "retail_avg": 2700.0,
+   "retail_n": 1
+  }
+ ],
+ "sales_terms": {
+  "markup_pct": 20,
+  "basis": "average of current prices seen at the maker's store and retailers on the dates shown (owner's instruction: retail + 20% until an authorized dealer)",
+  "delivery_proposed": {
+   "basketball": 149,
+   "trampoline": 99
+  },
+  "delivery_note": "Proposed: we buy the unit locally or receive it, and bring it to you. Zone surcharges match the trip fees in the draft price list.",
+  "status": "proposed, not approved"
+ },
  "note": "Canonical equipment registry for playguardpros.com. Install prices here are DRAFTS until the owner approves them.",
  "owner_price": {
   "id": "price-bb-inground-44-50",
@@ -216,6 +1270,60 @@
    "title": "playguardpros.com existing service-area data (_src/art.py)",
    "url": null,
    "type": "internal",
+   "checked": "2026-12-11"
+  },
+  "S-GR-STORE": {
+   "title": "Goalrilla store: in-ground basketball hoops (Goalrilla, Goaliath, Silverback)",
+   "url": "https://goalrilla.com/collections/in-ground-basketball-hoops",
+   "type": "manufacturer store",
+   "checked": "2026-12-11"
+  },
+  "S-ACAD-NXT54": {
+   "title": "Academy: Silverback NXT 54 in In-Ground Basketball Hoop",
+   "url": "https://www.academy.com/p/silverback-nxt-54-in-in-ground-basketball-hoop",
+   "type": "retailer",
+   "checked": "2026-12-11"
+  },
+  "S-WM-SBX54": {
+   "title": "Walmart: Silverback SBX 54 in In-Ground Basketball Hoop",
+   "url": "https://www.walmart.com/ip/656073159",
+   "type": "retailer",
+   "checked": "2026-12-11"
+  },
+  "S-SF-STORE": {
+   "title": "Springfree store: trampolines",
+   "url": "https://www.springfreetrampoline.com/collections/trampolines",
+   "type": "manufacturer store",
+   "checked": "2026-12-11"
+  },
+  "S-ACON-STORE": {
+   "title": "ACON US store: all products",
+   "url": "https://us.acon24.com/collections/all",
+   "type": "manufacturer store",
+   "checked": "2026-12-11"
+  },
+  "S-SKY-STORE": {
+   "title": "Skywalker Trampolines store: trampolines",
+   "url": "https://skywalkertrampolines.com/collections/trampolines",
+   "type": "manufacturer store",
+   "checked": "2026-12-11"
+  },
+  "S-SP-WARRANTY": {
+   "title": "Spalding warranty information",
+   "url": "https://www.spalding.com/customer-service/warranty-information",
+   "type": "manufacturer",
+   "checked": "2026-12-11"
+  },
+  "S-TX-PERMIT": {
+   "title": "Texas Comptroller: sales tax permit FAQ",
+   "url": "https://comptroller.texas.gov/taxes/sales/faq/permit.php",
+   "type": "agency",
+   "checked": "2026-12-11"
+  },
+  "S-ZAP-SMS": {
+   "title": "Zapier help: important update for SMS by Zapier users",
+   "url": "https://help.zapier.com/hc/en-us/articles/24178576809613/",
+   "type": "vendor",
    "checked": "2026-12-11"
   }
  },

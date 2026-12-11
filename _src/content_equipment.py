@@ -17,6 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REG = json.load(open(os.path.join(HERE, "data", "equipment.json")))
 ENABLED = bool(CFG.get("equipment_verticals"))
 PMODE = CFG.get("equipment_pricing", "hidden")
+SMODE = CFG.get("equipment_sales", "off") if PMODE != "hidden" else "off"   # off | draft | live : buy pages and checkout buttons
 DATE = REG["generated"]
 SRC = REG["sources"]
 BRANDS = {b["id"]: b for b in REG["brands"]}
@@ -459,6 +460,70 @@ def tr_cost_guide():
             "Trampoline assembly cost in Houston", "Published prices by size and type, what changes the price, and how to get ready.",
             body, [("/", "Home"), ("/trampolines/", "Trampolines"), (path, "Assembly cost")], [article_schema("Trampoline assembly cost in Houston", "Prices by size and type.", path, DATE), service_node("trampoline")], art="tramp")
 
+# ---------------------------------------------------------------- equipment sales (units bought at retail for the customer, resold at retail + markup)
+LINKS_FILE = os.path.join(HERE, "data", "square_links.json")
+LINKS = json.load(open(LINKS_FILE)) if os.path.exists(LINKS_FILE) else {}
+TERMS = REG.get("sales_terms", {})
+MARKUP = TERMS.get("markup_pct", 20) / 100
+def unit_install(u):
+    """Install price for one sellable unit, using the same tiers as the price list."""
+    if u["category"] == "basketball":
+        bb = u.get("backboard_in") or 0
+        return REG["owner_price"]["price"] if bb <= 50 else (695 if bb <= 60 else 795)
+    sz = str(u.get("size_ft", "")); nums = [int(x) for x in re.findall(r"\d+", sz)]; big = max(nums) if nums else 0
+    if u["brand"] == "springfree": return 349
+    if u.get("shape") in ("rectangular", "oval") or big >= 16: return 369
+    return 249 if big <= 12 else 299
+def unit_row(u):
+    sale = round(u["retail_avg"] * (1 + MARKUP), 2); deliv = TERMS.get("delivery_proposed", {}).get(u["category"], 0); inst = unit_install(u)
+    return dict(u, sale=sale, delivery=deliv, install=inst, unit_delivered=round(sale + deliv, 2), total=round(sale + deliv + inst, 2))
+def money(x): return f"${x:,.2f}"
+def shop_page(cat):
+    c = CATS[cat]; path = c["path"] + "buy/"
+    rows = [unit_row(u) for u in REG.get("sellable", []) if u["category"] == cat]
+    rows.sort(key=lambda r: (r["brand"], r["sale"]))
+    draft = ' <span class="badge-draft">Draft</span>' if SMODE == "draft" else ""
+    def btn(r, kind, label):
+        url = LINKS.get(r["sku"], {}).get(kind) if SMODE == "live" else None
+        if url: return f'<a class="btn btn-sm" href="{esc(url)}" rel="nofollow" data-buy="{esc(r["sku"])}:{kind}">{label}</a>'
+        q = f'/instant-quote/?service={c["q"]}&amp;brand={esc(BRANDS[r["brand"]]["name"])}&amp;model={esc(r["name"])}'
+        return f'<a class="btn btn-ghost btn-sm" href="{q}">{label.replace("Buy", "Request")}</a>'
+    trs = []
+    for r in rows:
+        spec = (f'{r["backboard_in"]} in, {r["mount"]}' if cat == "basketball" else f'{r["size_ft"]} ft {r["shape"]}, {r["type"]}')
+        seen = "; ".join(f'{money(o["price"])} {esc(o["seller"])}' for o in r["retail_obs"])
+        trs.append([f'<b>{esc(r["name"])}</b><br><span class="small">{esc(spec)}</span>', f'{money(r["retail_avg"])}<br><span class="small">{seen}</span>',
+                    f'<b>{money(r["sale"])}</b>', money(r["delivery"]), money(r["install"]), f'<b>{money(r["total"])}</b>',
+                    btn(r, "unit", "Buy unit") + " " + btn(r, "installed", "Buy installed")])
+    head = ["Model", "Average retail seen", "Our price", "Delivery", "Installation", "Delivered and installed", ""]
+    body = section(
+        f'<p>Pick a unit and pay online. We buy it new, bring it to your home and, if you choose, install it.{draft}</p>'
+        + f'<p class="small">Prices checked {esc(DATE)}. Our price is the average retail price we saw at the maker\'s store and retailers, plus {int(MARKUP*100)}%. '
+        + 'Delivery covers the trip inside our regular service area; farther addresses pay the trip fee on our price list. Sales tax is added at checkout.</p>'
+        + table(head, trs), "", head=("Prices", f'{c["name"]} you can order'))
+    body += section('<ul class="checks">'
+        '<li>We are an independent installer, not an authorized dealer of these brands. We buy each unit new from a retailer for you.</li>'
+        '<li>Manufacturer warranties can depend on where a unit was bought and who bought it. Check the maker\'s warranty terms before you order, and ask us if you are unsure.</li>'
+        '<li>Retail prices and stock change. If the unit costs us more than shown when we place your order, we contact you before going ahead, and you can cancel for a full refund.</li>'
+        '<li>In-ground goals need a Texas 811 utility locate and concrete cure time before the goal is mounted. Your install date follows the maker\'s cure time.</li></ul>',
+        "cream", head=("Before you order", "How ordering works"))
+    eq_page(path, f'Buy {c["name"]} Delivered and Installed | Tomball, Cypress, Spring, Katy', f'Order a {c["one"]} online with delivery and installation in Tomball and Greater Houston.',
+            f'Order a {c["one"]} with installation', "Our price, delivery and installation for each unit, with online checkout.", body,
+            [("/", "Home"), (c["path"], c["name"]), (path, "Order")], [], art=c["icon"])
+
+def square_payloads():
+    """Square Checkout API (CreatePaymentLink) bodies for each unit: unit+delivery and unit+delivery+install. Written to a private folder, never published."""
+    loc = CFG.get("square_location_id", "LKDXPHK5GMS94"); out = []
+    for u in REG.get("sellable", []):
+        r = unit_row(u)
+        def li(name, amt): return {"name": name, "quantity": "1", "base_price_money": {"amount": int(round(amt * 100)), "currency": "USD"}}
+        base = [li(r["name"], r["sale"]), li("Delivery to your home (regular service area)", r["delivery"])]
+        for kind, items in (("unit", base), ("installed", base + [li(f'Installation: {r["name"]}', r["install"])])):
+            out.append({"sku": r["sku"], "kind": kind, "total": sum(i["base_price_money"]["amount"] for i in items) / 100,
+                        "body": {"idempotency_key": f'pg-{r["sku"]}-{kind}-v1', "order": {"location_id": loc, "line_items": items},
+                                 "checkout_options": {"ask_for_shipping_address": True, "redirect_url": SITE + "/order-received/"}, "description": f'{r["name"]} ({kind})'}})
+    return out
+
 # ---------------------------------------------------------------- public catalog endpoint
 def public_catalog():
     out = dict(name="Bluebonnet PlayGuard equipment reference", publisher=SITE + "/#business", generated=DATE, license="https://creativecommons.org/licenses/by/4.0/",
@@ -473,6 +538,18 @@ def public_catalog():
 def build():
     if not ENABLED: return []
     basketball(); trampolines()
+    if SMODE in ("draft", "live"):
+        shop_page("basketball"); shop_page("trampoline")
+        for pg in PAGES:
+            for cat, c in CATS.items():
+                if pg["path"] == c["path"]:
+                    pg["body"] = section(f'<p><b>Want us to supply the {c["one"]} too?</b> <a href="{c["path"]}buy/">See units you can order online with delivery and installation</a>.</p>', "") + pg["body"]
+        eq_page("/order-received/", "Order received | Bluebonnet PlayGuard", "Thanks for your order.", "Thanks, your order is in",
+                "We got your payment and will call or text you within one business day to set your delivery and install date.",
+                section(f'<p>Your receipt comes from Square by email. Questions about your order: call or text <a href="tel:{CFG["phone_e164"]}">{esc(CFG["phone_display"])}</a>.</p>'
+                        '<p>Before an in-ground goal goes in, we request a Texas 811 utility locate, which takes at least two business days.</p>', ""),
+                [("/", "Home"), ("/order-received/", "Order received")])
+        PAGES[-1]["noindex"] = True
     ASSETS["/assets/equipment-index.json"] = json.dumps(build_index(), separators=(",", ":"))
     ASSETS["/data/equipment-catalog.json"] = public_catalog()
     return PAGES

@@ -31,5 +31,8 @@
   "equipment_verticals": true,
   "equipment_pricing": "draft",
   "_equipment_note": "equipment_verticals true builds the basketball goal and trampoline hubs. equipment_pricing: hidden (no prices), draft (prices with a Draft badge, pages noindex, for review), approved (prices public).",
-  "_ga4_note": "Optional Google Analytics 4 measurement ID (G-XXXXXXX). Leave empty for no analytics."
+  "_ga4_note": "Optional Google Analytics 4 measurement ID (G-XXXXXXX). Leave empty for no analytics.",
+  "equipment_sales": "draft",
+  "_equipment_sales_note": "off = no order pages. draft = order pages built with Draft badge, noindex, Request buttons only. live = Buy buttons use the Square payment links in data/square_links.json.",
+  "square_location_id": "LKDXPHK5GMS94"
 }
