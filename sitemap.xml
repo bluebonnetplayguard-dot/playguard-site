@@ -1,22 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://playguardpros.com/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority></url>
-  <url><loc>https://playguardpros.com/services/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://playguardpros.com/services/playground-inspections/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>https://playguardpros.com/services/hic-impact-testing/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>https://playguardpros.com/services/expert-witness/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>https://playguardpros.com/services/municipal-contracts/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>https://playguardpros.com/services/ada-compliance/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>https://playguardpros.com/services/repairs-surfacing/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>https://playguardpros.com/installations/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>https://playguardpros.com/installations/residential/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>https://playguardpros.com/projects/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://playguardpros.com/installations/outdoor/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>https://playguardpros.com/installations/indoor/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>https://playguardpros.com/credentials/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://playguardpros.com/about/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://playguardpros.com/service-area/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://playguardpros.com/playground-safety-standards-faq/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://playguardpros.com/contact/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://playguardpros.com/privacy/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/</loc><lastmod>2026-12-11</lastmod><priority>1.0</priority></url>
+<url><loc>https://playguardpros.com/services/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/commercial/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/commercial/capabilities/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/partners/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/retailer-installation/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/services/playground-installation/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/services/playground-inspections/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/services/hic-impact-testing/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/services/playground-surfacing/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/services/playground-repairs/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/services/expert-witness/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/services/ada-compliance/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/services/playset-assembly/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/services/gazebo-assembly/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/services/shed-assembly/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/services/basketball-goal-installation/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/services/trampoline-assembly/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/services/fitness-equipment-assembly/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/services/furniture-assembly/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/service-areas/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://playguardpros.com/service-areas/southeast-texas/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/service-areas/southwest-louisiana/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/service-areas/greater-houston/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/service-areas/texas/beaumont/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/service-areas/texas/port-arthur/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/service-areas/texas/nederland/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/service-areas/texas/orange/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/service-areas/texas/lumberton/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/service-areas/louisiana/lake-charles/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/service-areas/louisiana/sulphur/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/service-areas/louisiana/moss-bluff/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/service-areas/louisiana/deridder/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/service-areas/louisiana/jennings/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/resources/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/resources/fall-zones-and-surfacing/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/resources/playground-inspection-types/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/resources/gulf-coast-installation/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/resources/site-preparation/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/resources/questions-school-districts-should-ask/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/resources/questions-homeowners-should-ask/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/resources/residential-vs-commercial-equipment/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/playground-safety-standards-faq/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/about/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/credentials/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/projects/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/contact/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/instant-quote/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+<url><loc>https://playguardpros.com/privacy/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
 </urlset>

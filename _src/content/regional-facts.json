@@ -1,0 +1,681 @@
+{
+  "generated": "2026-12-10",
+  "method_notes": [
+    "Populations: 2020 Census P.L. 94-171 Table P1, retrieved through the Census Data API (via the Firecrawl census-gov connector). Census QuickFacts was offline for maintenance (HTTP 503) on 2026-12-10.",
+    "Retailers: verified only from each retailer's own state store directory / store page on 2026-12-10. 'In city' means the store's official address city matches; a store with a neighboring city's address is noted but not counted. Absence = not found in that retailer's official state directory.",
+    "Directory sources: Lowe's https://www.lowes.com/Lowes-Stores/Texas/TX / https://www.lowes.com/Lowes-Stores/Louisiana/LA; Home Depot https://www.homedepot.com/l/TX / https://www.homedepot.com/l/LA; Academy https://www.academy.com/storelocator/texas / https://www.academy.com/storelocator/louisiana; Target https://www.target.com/store-locator/store-directory/texas / https://www.target.com/store-locator/store-directory/louisiana; Tractor Supply https://www.tractorsupply.com/tsc/store-locations/texas / https://www.tractorsupply.com/tsc/store-locations/louisiana; Walmart https://www.walmart.com/store-directory/tx / https://www.walmart.com/store-directory/la; Costco via Costco warehouse locator (nearest to Beaumont: Humble TX ~70 mi; nearest to Lake Charles: Lafayette LA ~68 mi).",
+    "Highways: Texas from the TSHA Handbook of Texas location sentences; Louisiana only where an LaDOTD page names them. Unsourced highways deliberately omitted.",
+    "TDI windstorm zone text references the 2006 IBC/IRC; confirm current TDI windstorm requirements before using as a code claim."
+  ],
+  "metro_areas": {
+    "Beaumont-Port Arthur, TX MSA (CBSA 13140)": {
+      "components": [
+        "Hardin County",
+        "Jefferson County",
+        "Orange County"
+      ],
+      "source": "https://www.bls.gov/bls/omb-bulletin-23-01-revised-delineations-of-metropolitan-statistical-areas.pdf",
+      "note": "OMB Bulletin 23-01 (July 2023). HUD's Oct 2023 market analysis still uses the older 4-county area (adds Newton County): https://www.huduser.gov/portal/publications/pdf/BeaumontPortArthurTX-CHMA-23.pdf"
+    },
+    "Lake Charles, LA MSA (CBSA 29340)": {
+      "components": [
+        "Calcasieu Parish",
+        "Cameron Parish",
+        "Jefferson Davis Parish"
+      ],
+      "source": "https://www.bls.gov/bls/omb-bulletin-23-01-revised-delineations-of-metropolitan-statistical-areas.pdf",
+      "note": "OMB Bulletin 23-01. HUD's Apr 2023 profile uses the older 2-parish area (Calcasieu, Cameron): https://www.huduser.gov/portal/periodicals/USHMC/reg/LakeCharlesLA-HMP-23.pdf. Combined Statistical Area membership not verified."
+    }
+  },
+  "places": [
+    {
+      "name": "Beaumont",
+      "state": "TX",
+      "county_or_parish": "Jefferson County",
+      "county_or_parish_source": "https://www.tshaonline.org/handbook/entries/beaumont-tx",
+      "population_2020": 115282,
+      "population_source": "2020 Census P.L. 94-171 Redistricting Data, Table P1 (P1_001N total population), Beaumont city, Texas (place 4807000); Census Data API https://api.census.gov/data/2020/dec/pl?get=group(P1)&ucgid=pseudo(0400000US48$1600000)",
+      "school_districts": [
+        {
+          "name": "Beaumont ISD",
+          "source": "https://www.bmtisd.com/about-bisd/general-information"
+        },
+        {
+          "name": "(NCES lists Beaumont ISD, 3395 Harrison Ave, Beaumont)",
+          "source": "https://nces.ed.gov/ccd/districtsearch/district_list.asp?Search=1&details=1&State=48&County=Jefferson"
+        }
+      ],
+      "highways": [
+        {
+          "name": "I-10",
+          "source": "https://www.tshaonline.org/handbook/entries/beaumont-tx"
+        }
+      ],
+      "parks_dept": {
+        "name": "City of Beaumont Parks and Recreation (Parks & Greenspace)",
+        "url": "https://www.beaumonttexas.gov/299/Parks-Greenspace"
+      },
+      "retailers_verified": {
+        "Lowe's": "https://www.lowes.com/store/TX-Beaumont/0095",
+        "The Home Depot": "https://www.homedepot.com/l/Beaumont/TX/Beaumont/77703/501",
+        "Academy Sports + Outdoors": "https://www.academy.com/storelocator/texas/beaumont/store-0037",
+        "Walmart Supercenter": "https://www.walmart.com/store/651-beaumont-tx",
+        "Sam's Club": "https://www.samsclub.com/club/8275-beaumont-tx",
+        "Target": "https://www.target.com/sl/beaumont/158",
+        "Tractor Supply": "https://www.tractorsupply.com/tsc/store_Beaumont-TX-77708_733"
+      },
+      "local_facts": [
+        {
+          "fact": "Hurricane Harvey (Aug 24-31, 2017): widespread storm-total rainfall over 40 inches flooded over 64,000 homes in Jefferson County; hardest-hit areas included Port Arthur, Groves, Bevil Oaks, Hamshire, Fannett, China and the northeast side of Beaumont.",
+          "source": "https://www.weather.gov/lch/2017harvey"
+        },
+        {
+          "fact": "HUD: Hurricane Harvey (Aug 2017) flooded an estimated 103,700 housing units and destroyed an estimated 6,225 homes in the Beaumont-Port Arthur housing market area; Tropical Storm Imelda (2019) flooded more than 5,100 more units.",
+          "source": "https://www.huduser.gov/portal/publications/pdf/BeaumontPortArthurTX-CHMA-23.pdf"
+        },
+        {
+          "fact": "Texas Department of Insurance windstorm map lists this city in the Inland II zone (110 mph 3-second-gust design wind speed; zone text references the 2006 IBC/IRC with Texas revisions).",
+          "source": "https://tdi.texas.gov/WIND/maps/jefferso.html"
+        }
+      ],
+      "notes": "County seat of Jefferson County (TSHA). Costco: none - nearest warehouse per Costco locator is Humble TX (~70 mi). Walmart directory lists only 1 Walmart with a Beaumont address (Supercenter #651, 4145 Dowlen Rd); other nearby Supercenters carry Port Arthur addresses. US-69/96/287 and US-90 not verified from a cited source."
+    },
+    {
+      "name": "Port Arthur",
+      "state": "TX",
+      "county_or_parish": "Jefferson County",
+      "county_or_parish_source": "https://www.tshaonline.org/handbook/entries/port-arthur-tx",
+      "population_2020": 56039,
+      "population_source": "2020 Census P.L. 94-171 Redistricting Data, Table P1 (P1_001N total population), Port Arthur city, Texas (place 4858820); Census Data API https://api.census.gov/data/2020/dec/pl?get=group(P1)&ucgid=pseudo(0400000US48$1600000)",
+      "school_districts": [
+        {
+          "name": "Port Arthur ISD",
+          "source": "https://paisd.org"
+        },
+        {
+          "name": "Sabine Pass ISD (separate district in Sabine Pass area, Jefferson County)",
+          "source": "https://nces.ed.gov/ccd/districtsearch/district_list.asp?Search=1&details=1&State=48&County=Jefferson"
+        }
+      ],
+      "highways": [
+        {
+          "name": "SH-87",
+          "source": "https://www.tshaonline.org/handbook/entries/port-arthur-tx"
+        }
+      ],
+      "parks_dept": {
+        "name": "City of Port Arthur Parks and Recreation",
+        "url": "https://www.portarthurtx.gov/179/Parks-Recreation"
+      },
+      "retailers_verified": {
+        "Lowe's": "https://www.lowes.com/store/TX-Port-Arthur/1151",
+        "Academy Sports + Outdoors": "https://www.academy.com/storelocator/texas/port-arthur/store-0014",
+        "Walmart Supercenter": "https://www.walmart.com/store/449-port-arthur-tx (Port Arthur Groves Twin City Hwy Supercenter, 4999 N Twin City Hwy); https://www.walmart.com/store/408-port-arthur-tx (Port Arthur Nederland Memorial Supercenter, 8585 Memorial Blvd)",
+        "Target": "https://www.target.com/sl/port-arthur/1877",
+        "Tractor Supply": "https://www.tractorsupply.com/tsc/store_PortArthur-TX-77640_2049"
+      },
+      "local_facts": [
+        {
+          "fact": "Hurricane Harvey (Aug 24-31, 2017): widespread storm-total rainfall over 40 inches flooded over 64,000 homes in Jefferson County; hardest-hit areas included Port Arthur, Groves, Bevil Oaks, Hamshire, Fannett, China and the northeast side of Beaumont.",
+          "source": "https://www.weather.gov/lch/2017harvey"
+        },
+        {
+          "fact": "TDI windstorm map lists Port Arthur in both the Inland I (120 mph) and Seaward (130 mph) zones; Pleasure Island and Sabine Pass are Seaward.",
+          "source": "https://tdi.texas.gov/WIND/maps/jefferso.html"
+        }
+      ],
+      "notes": "The Home Depot: no Port Arthur store in HD's TX directory (nearest: Beaumont #501). Sam's Club/Costco: none verified in city. City adopted a Parks and Recreation Master Plan Nov 7, 2023 (https://portarthurtx.gov/DocumentCenter/View/14019/Port-Arthur-Parks-Master-Plan). Other highways (SH-73, US-69/96/287) not verified from a cited source."
+    },
+    {
+      "name": "Nederland",
+      "state": "TX",
+      "county_or_parish": "Jefferson County",
+      "county_or_parish_source": "https://www.tshaonline.org/handbook/entries/nederland-tx",
+      "population_2020": 18856,
+      "population_source": "2020 Census P.L. 94-171 Redistricting Data, Table P1 (P1_001N total population), Nederland city, Texas (place 4850580); Census Data API https://api.census.gov/data/2020/dec/pl?get=group(P1)&ucgid=pseudo(0400000US48$1600000)",
+      "school_districts": [
+        {
+          "name": "Nederland ISD",
+          "source": "https://nces.ed.gov/ccd/districtsearch/district_list.asp?Search=1&details=1&State=48&County=Jefferson"
+        }
+      ],
+      "highways": [
+        {
+          "name": "US-69/96/287",
+          "source": "https://www.tshaonline.org/handbook/entries/nederland-tx"
+        },
+        {
+          "name": "SH-347",
+          "source": "https://www.tshaonline.org/handbook/entries/nederland-tx"
+        },
+        {
+          "name": "FM-365, FM-366",
+          "source": "https://www.tshaonline.org/handbook/entries/nederland-tx"
+        }
+      ],
+      "parks_dept": {
+        "name": "City of Nederland Parks & Recreation",
+        "url": "https://www.facebook.com/100063583510820/"
+      },
+      "retailers_verified": {},
+      "local_facts": [
+        {
+          "fact": "Harvey's highest storm-total rainfall reports were 60.58 inches near Nederland and 60.54 inches near Groves (NWS Lake Charles).",
+          "source": "https://www.weather.gov/lch/2017harvey"
+        },
+        {
+          "fact": "Texas Department of Insurance windstorm map lists this city in the Inland I zone (120 mph 3-second-gust design wind speed; zone text references the 2006 IBC/IRC with Texas revisions).",
+          "source": "https://tdi.texas.gov/WIND/maps/jefferso.html"
+        }
+      ],
+      "notes": "No in-city stores verified for the listed retailers. Walmart's 'Port Arthur Nederland Memorial Supercenter' (8585 Memorial Blvd) carries a Port Arthur address. Parks dept found only via its Facebook page; official city web page not verified."
+    },
+    {
+      "name": "Port Neches",
+      "state": "TX",
+      "county_or_parish": "Jefferson County",
+      "county_or_parish_source": "https://www.tshaonline.org/handbook/entries/port-neches-tx",
+      "population_2020": 13692,
+      "population_source": "2020 Census P.L. 94-171 Redistricting Data, Table P1 (P1_001N total population), Port Neches city, Texas (place 4858940); Census Data API https://api.census.gov/data/2020/dec/pl?get=group(P1)&ucgid=pseudo(0400000US48$1600000)",
+      "school_districts": [
+        {
+          "name": "Port Neches-Groves ISD",
+          "source": "https://nces.ed.gov/ccd/districtsearch/district_list.asp?Search=1&details=1&State=48&County=Jefferson"
+        }
+      ],
+      "highways": [
+        {
+          "name": "SH-347",
+          "source": "https://www.tshaonline.org/handbook/entries/port-neches-tx"
+        },
+        {
+          "name": "FM-365, FM-366",
+          "source": "https://www.tshaonline.org/handbook/entries/port-neches-tx"
+        }
+      ],
+      "parks_dept": {
+        "name": "",
+        "url": ""
+      },
+      "retailers_verified": {},
+      "local_facts": [
+        {
+          "fact": "Hurricane Harvey (Aug 24-31, 2017): widespread storm-total rainfall over 40 inches flooded over 64,000 homes in Jefferson County; hardest-hit areas included Port Arthur, Groves, Bevil Oaks, Hamshire, Fannett, China and the northeast side of Beaumont.",
+          "source": "https://www.weather.gov/lch/2017harvey"
+        },
+        {
+          "fact": "Texas Department of Insurance windstorm map lists this city in the Inland I zone (120 mph 3-second-gust design wind speed; zone text references the 2006 IBC/IRC with Texas revisions).",
+          "source": "https://tdi.texas.gov/WIND/maps/jefferso.html"
+        }
+      ],
+      "notes": "City site: https://www.ci.port-neches.tx.us (parks department page not verified). No in-city stores verified for listed retailers."
+    },
+    {
+      "name": "Groves",
+      "state": "TX",
+      "county_or_parish": "Jefferson County",
+      "county_or_parish_source": "https://www.tshaonline.org/handbook/entries/groves-tx",
+      "population_2020": 17335,
+      "population_source": "2020 Census P.L. 94-171 Redistricting Data, Table P1 (P1_001N total population), Groves city, Texas (place 4831328); Census Data API https://api.census.gov/data/2020/dec/pl?get=group(P1)&ucgid=pseudo(0400000US48$1600000)",
+      "school_districts": [
+        {
+          "name": "Port Neches-Groves ISD",
+          "source": "https://nces.ed.gov/ccd/districtsearch/district_list.asp?Search=1&details=1&State=48&County=Jefferson"
+        }
+      ],
+      "highways": [
+        {
+          "name": "SH-73",
+          "source": "https://www.tshaonline.org/handbook/entries/groves-tx"
+        },
+        {
+          "name": "SH-87",
+          "source": "https://www.tshaonline.org/handbook/entries/groves-tx"
+        },
+        {
+          "name": "SH-347",
+          "source": "https://www.tshaonline.org/handbook/entries/groves-tx"
+        }
+      ],
+      "parks_dept": {
+        "name": "",
+        "url": ""
+      },
+      "retailers_verified": {},
+      "local_facts": [
+        {
+          "fact": "Harvey's highest storm-total rainfall reports were 60.58 inches near Nederland and 60.54 inches near Groves (NWS Lake Charles).",
+          "source": "https://www.weather.gov/lch/2017harvey"
+        },
+        {
+          "fact": "Hurricane Harvey (Aug 24-31, 2017): widespread storm-total rainfall over 40 inches flooded over 64,000 homes in Jefferson County; hardest-hit areas included Port Arthur, Groves, Bevil Oaks, Hamshire, Fannett, China and the northeast side of Beaumont.",
+          "source": "https://www.weather.gov/lch/2017harvey"
+        },
+        {
+          "fact": "Texas Department of Insurance windstorm map lists this city in the Inland I zone (120 mph 3-second-gust design wind speed; zone text references the 2006 IBC/IRC with Texas revisions).",
+          "source": "https://tdi.texas.gov/WIND/maps/jefferso.html"
+        }
+      ],
+      "notes": "Parks department not verified. Walmart 'Port Arthur Groves Twin City Hwy Supercenter' (4999 N Twin City Hwy) carries a Port Arthur address, so not counted as in Groves."
+    },
+    {
+      "name": "Orange",
+      "state": "TX",
+      "county_or_parish": "Orange County",
+      "county_or_parish_source": "https://www.tshaonline.org/handbook/entries/orange-tx",
+      "population_2020": 19324,
+      "population_source": "2020 Census P.L. 94-171 Redistricting Data, Table P1 (P1_001N total population), Orange city, Texas (place 4854132); Census Data API https://api.census.gov/data/2020/dec/pl?get=group(P1)&ucgid=pseudo(0400000US48$1600000)",
+      "school_districts": [
+        {
+          "name": "West Orange-Cove CISD",
+          "source": "https://schools.texastribune.org/districts/west-orange-cove-cisd/support/"
+        }
+      ],
+      "highways": [
+        {
+          "name": "US-90",
+          "source": "https://www.tshaonline.org/handbook/entries/orange-tx"
+        },
+        {
+          "name": "I-10 (NWS reports Harvey floodwater over I-10 near the city of Orange)",
+          "source": "https://www.weather.gov/lch/2017harvey"
+        }
+      ],
+      "parks_dept": {
+        "name": "City of Orange Parks & Recreation (registration portal; parks maintained under Public Works)",
+        "url": "https://esuite.orangetexas.net/prod/ParksRec/portal/home/Class/ClassSearch"
+      },
+      "retailers_verified": {
+        "The Home Depot": "https://www.homedepot.com/l/Orange/TX/Orange/77630/8419",
+        "Tractor Supply": "https://www.tractorsupply.com/tsc/store_Orange-TX-77632_1194 (Orange 77632 mailing address; city-limits location not verified)"
+      },
+      "local_facts": [
+        {
+          "fact": "Hurricane Harvey (Aug 24-31, 2017): 30-50 inches of rain flooded over 27,742 homes in Orange County; water covered parts of I-10 in Rose City, Vidor and near the city of Orange.",
+          "source": "https://www.weather.gov/lch/2017harvey"
+        },
+        {
+          "fact": "HUD: Hurricane Harvey (Aug 2017) flooded an estimated 103,700 housing units and destroyed an estimated 6,225 homes in the Beaumont-Port Arthur housing market area; Tropical Storm Imelda (2019) flooded more than 5,100 more units.",
+          "source": "https://www.huduser.gov/portal/publications/pdf/BeaumontPortArthurTX-CHMA-23.pdf"
+        }
+      ],
+      "notes": "Orange County seat. Walmart: nearest Supercenter in directory is West Orange Supercenter (3115 Edgar Brown Dr, West Orange TX 77630) - a separate city, not counted. No Lowe's, Academy or Target in TX directories for Orange. Other districts (e.g., Little Cypress-Mauriceville CISD) may serve parts of the Orange area - not verified. City site: https://www.orangetexas.gov"
+    },
+    {
+      "name": "Bridge City",
+      "state": "TX",
+      "county_or_parish": "Orange County",
+      "county_or_parish_source": "https://www.tshaonline.org/handbook/entries/bridge-city-tx",
+      "population_2020": 9546,
+      "population_source": "2020 Census P.L. 94-171 Redistricting Data, Table P1 (P1_001N total population), Bridge City city, Texas (place 4810252); Census Data API https://api.census.gov/data/2020/dec/pl?get=group(P1)&ucgid=pseudo(0400000US48$1600000)",
+      "school_districts": [
+        {
+          "name": "Bridge City ISD",
+          "source": "https://www.bridgecityisd.net"
+        }
+      ],
+      "highways": [
+        {
+          "name": "SH-73/87",
+          "source": "https://www.tshaonline.org/handbook/entries/bridge-city-tx"
+        },
+        {
+          "name": "FM-1442",
+          "source": "https://www.tshaonline.org/handbook/entries/bridge-city-tx"
+        }
+      ],
+      "parks_dept": {
+        "name": "",
+        "url": ""
+      },
+      "retailers_verified": {
+        "Walmart (store type shown as 'Bridge City Store', not labeled Supercenter)": "https://www.walmart.com/store/283-bridge-city-tx"
+      },
+      "local_facts": [
+        {
+          "fact": "Hurricane Harvey (Aug 24-31, 2017): 30-50 inches of rain flooded over 27,742 homes in Orange County; water covered parts of I-10 in Rose City, Vidor and near the city of Orange.",
+          "source": "https://www.weather.gov/lch/2017harvey"
+        }
+      ],
+      "notes": "City site: https://www.bridgecitytex.com (a 'bc-parks' page is referenced but a parks department was not verified). Walmart store at 795 Texas Ave is listed as 'Bridge City Store' - Supercenter status not verified."
+    },
+    {
+      "name": "Vidor",
+      "state": "TX",
+      "county_or_parish": "Orange County",
+      "county_or_parish_source": "https://www.tshaonline.org/handbook/entries/vidor-tx",
+      "population_2020": 9789,
+      "population_source": "2020 Census P.L. 94-171 Redistricting Data, Table P1 (P1_001N total population), Vidor city, Texas (place 4875476); Census Data API https://api.census.gov/data/2020/dec/pl?get=group(P1)&ucgid=pseudo(0400000US48$1600000)",
+      "school_districts": [
+        {
+          "name": "Vidor ISD",
+          "source": "https://www.vidorisd.org/309471_2"
+        }
+      ],
+      "highways": [
+        {
+          "name": "I-10",
+          "source": "https://www.tshaonline.org/handbook/entries/vidor-tx"
+        },
+        {
+          "name": "FM-105",
+          "source": "https://www.tshaonline.org/handbook/entries/vidor-tx"
+        }
+      ],
+      "parks_dept": {
+        "name": "",
+        "url": ""
+      },
+      "retailers_verified": {
+        "Walmart Supercenter": "https://www.walmart.com/store/457-vidor-tx",
+        "Tractor Supply": "https://www.tractorsupply.com/tsc/store_Vidor-TX-77662_2981"
+      },
+      "local_facts": [
+        {
+          "fact": "Hurricane Harvey (Aug 24-31, 2017): 30-50 inches of rain flooded over 27,742 homes in Orange County; water covered parts of I-10 in Rose City, Vidor and near the city of Orange.",
+          "source": "https://www.weather.gov/lch/2017harvey"
+        }
+      ],
+      "notes": "City site: https://cityofvidor.gov (parks dept not verified)."
+    },
+    {
+      "name": "Lumberton",
+      "state": "TX",
+      "county_or_parish": "Hardin County",
+      "county_or_parish_source": "https://www.tshaonline.org/handbook/entries/lumberton-tx",
+      "population_2020": 13554,
+      "population_source": "2020 Census P.L. 94-171 Redistricting Data, Table P1 (P1_001N total population), Lumberton city, Texas (place 4845120); Census Data API https://api.census.gov/data/2020/dec/pl?get=group(P1)&ucgid=pseudo(0400000US48$1600000)",
+      "school_districts": [
+        {
+          "name": "Lumberton ISD",
+          "source": "https://schools.texastribune.org/districts/lumberton-isd/support/"
+        }
+      ],
+      "highways": [
+        {
+          "name": "US-69/287",
+          "source": "https://www.tshaonline.org/handbook/entries/lumberton-tx"
+        },
+        {
+          "name": "US-96",
+          "source": "https://www.tshaonline.org/handbook/entries/lumberton-tx"
+        }
+      ],
+      "parks_dept": {
+        "name": "",
+        "url": ""
+      },
+      "retailers_verified": {
+        "Walmart Supercenter": "https://www.walmart.com/store/384-lumberton-tx"
+      },
+      "local_facts": [
+        {
+          "fact": "Hurricane Harvey (2017): 20-40 inches of rain fell across Hardin County, flooding almost 10,000 homes; worst-hit areas were around Lumberton, Silsbee, Sour Lake and Kountze.",
+          "source": "https://www.weather.gov/lch/2017harvey"
+        }
+      ],
+      "notes": "Parks dept not verified. Official ISD website not verified (source is Texas Tribune Public Schools Explorer, built on TEA data)."
+    },
+    {
+      "name": "Silsbee",
+      "state": "TX",
+      "county_or_parish": "Hardin County",
+      "county_or_parish_source": "https://www.tshaonline.org/handbook/entries/silsbee-tx",
+      "population_2020": 6935,
+      "population_source": "2020 Census P.L. 94-171 Redistricting Data, Table P1 (P1_001N total population), Silsbee city, Texas (place 4867832); Census Data API https://api.census.gov/data/2020/dec/pl?get=group(P1)&ucgid=pseudo(0400000US48$1600000)",
+      "school_districts": [
+        {
+          "name": "Silsbee ISD",
+          "source": "https://www.silsbeeisd.org/about-us/about-us"
+        }
+      ],
+      "highways": [
+        {
+          "name": "US-96",
+          "source": "https://www.tshaonline.org/handbook/entries/silsbee-tx"
+        },
+        {
+          "name": "SH-327",
+          "source": "https://www.tshaonline.org/handbook/entries/silsbee-tx"
+        },
+        {
+          "name": "FM-92, FM-418",
+          "source": "https://www.tshaonline.org/handbook/entries/silsbee-tx"
+        }
+      ],
+      "parks_dept": {
+        "name": "",
+        "url": ""
+      },
+      "retailers_verified": {
+        "Walmart Supercenter": "https://www.walmart.com/store/383-silsbee-tx"
+      },
+      "local_facts": [
+        {
+          "fact": "Hurricane Harvey (2017): 20-40 inches of rain fell across Hardin County, flooding almost 10,000 homes; worst-hit areas were around Lumberton, Silsbee, Sour Lake and Kountze.",
+          "source": "https://www.weather.gov/lch/2017harvey"
+        },
+        {
+          "fact": "During Harvey the U.S. Highway 96 bridge over Village Creek near Silsbee collapsed due to flood waters.",
+          "source": "https://www.weather.gov/lch/2017harvey"
+        }
+      ],
+      "notes": "City site: https://www.cityofsilsbee.com (parks dept not verified)."
+    },
+    {
+      "name": "Lake Charles",
+      "state": "LA",
+      "county_or_parish": "Calcasieu Parish",
+      "county_or_parish_source": "https://dotd.la.gov/about/office-of-the-secretary/innovative-procurement/ip-projects/public-private-partnership-projects/i-10-calcasieu-river-bridge",
+      "population_2020": 84872,
+      "population_source": "2020 Census P.L. 94-171 Redistricting Data, Table P1 (P1_001N total population), Lake Charles city, Louisiana (place 2241155); Census Data API https://api.census.gov/data/2020/dec/pl?get=group(P1)&ucgid=pseudo(0400000US22$1600000)",
+      "school_districts": [
+        {
+          "name": "Calcasieu Parish School Board",
+          "source": "https://www.cpsb.org/our-district"
+        }
+      ],
+      "highways": [
+        {
+          "name": "I-10",
+          "source": "https://dotd.la.gov/about/office-of-the-secretary/innovative-procurement/ip-projects/public-private-partnership-projects/i-10-calcasieu-river-bridge"
+        },
+        {
+          "name": "I-210",
+          "source": "https://dotd.la.gov/about/office-of-the-secretary/innovative-procurement/ip-projects/public-private-partnership-projects/i-10-calcasieu-river-bridge"
+        }
+      ],
+      "parks_dept": {
+        "name": "City of Lake Charles Parks and Recreation Department (found via Facebook/listings; city web page not verified)",
+        "url": "https://m.facebook.com/pages/City-of-Lake-Charles-Parks-and-Recreation-Department/941650795880559"
+      },
+      "retailers_verified": {
+        "Lowe's": "https://www.lowes.com/store/LA-Lake-Charles/0589",
+        "The Home Depot": "https://www.homedepot.com/l/Lake-Charles/LA/Lake-Charles/70615/363",
+        "Academy Sports + Outdoors": "https://www.academy.com/storelocator/louisiana/lake-charles/store-0237",
+        "Walmart Supercenter": "https://www.walmart.com/store/1204-lake-charles-la (Nelson Rd); https://www.walmart.com/store/469-lake-charles-la (Hwy 14/Gerstner Memorial Blvd); https://www.walmart.com/store/521-lake-charles-la (N Hwy 171/MLK Hwy)",
+        "Sam's Club": "https://www.samsclub.com/club/8265-lake-charles-la",
+        "Target": "https://www.target.com/sl/lake-charles/1399",
+        "Tractor Supply": "https://www.tractorsupply.com/tsc/store_LakeCharles-LA-70607_2373"
+      },
+      "local_facts": [
+        {
+          "fact": "Hurricane Laura struck Cameron Parish on Aug 27, 2020 as a Category 4 storm with 150 mph sustained winds; Hurricane Delta made landfall in Louisiana Oct 9, 2020 as a strong Category 2.",
+          "source": "https://www.doa.la.gov/media/rqalp3eo/2020-21-storms-apa-2-2-24-23.pdf"
+        },
+        {
+          "fact": "In the 2020 storms, Calcasieu Parish sustained 59% of all properties damaged and 62% of all major/severe-damaged properties in Louisiana's declared parishes (LA Office of Community Development).",
+          "source": "https://www.doa.la.gov/media/rqalp3eo/2020-21-storms-apa-2-2-24-23.pdf"
+        },
+        {
+          "fact": "LaDOTD is building a new I-10 Calcasieu River Bridge north of the existing bridge (I-10/I-210 interchange to the Ryan Street exit); the old bridge will be demolished once the new one opens.",
+          "source": "https://dotd.la.gov/about/office-of-the-secretary/innovative-procurement/ip-projects/public-private-partnership-projects/i-10-calcasieu-river-bridge"
+        },
+        {
+          "fact": "HUD (as of Apr 1, 2023) notes apartment complexes and single-family homes still being repaired/renovated after Hurricanes Laura (Aug 2020) and Delta (Oct 2020).",
+          "source": "https://www.huduser.gov/portal/periodicals/USHMC/reg/LakeCharlesLA-HMP-23.pdf"
+        }
+      ],
+      "notes": "Parish per LaDOTD project page ('Lake Charles, Calcasieu Parish'). Costco: none - nearest warehouse per Costco locator is Lafayette LA (~68 mi). A second Tractor Supply (#1188) has a Lake Charles 70611 mailing address (70611 is the Moss Bluff/north Lake Charles ZIP) - exact jurisdiction not verified. US-90, US-171, LA-14 not verified from a cited source (Walmart store names reference 'Hwy 14' and 'N Hwy 171')."
+    },
+    {
+      "name": "Sulphur",
+      "state": "LA",
+      "county_or_parish": "Calcasieu Parish",
+      "county_or_parish_source": "https://www.cpsb.org/our-district",
+      "population_2020": 21809,
+      "population_source": "2020 Census P.L. 94-171 Redistricting Data, Table P1 (P1_001N total population), Sulphur city, Louisiana (place 2273640); Census Data API https://api.census.gov/data/2020/dec/pl?get=group(P1)&ucgid=pseudo(0400000US22$1600000)",
+      "school_districts": [
+        {
+          "name": "Calcasieu Parish School Board",
+          "source": "https://www.cpsb.org/our-district"
+        }
+      ],
+      "highways": [],
+      "parks_dept": {
+        "name": "Sulphur Parks and Recreation (SPAR) - a recreation district, not a city department (verify)",
+        "url": "http://www.sulphurparks.com"
+      },
+      "retailers_verified": {
+        "Lowe's": "https://www.lowes.com/store/LA-Sulphur/1899",
+        "Walmart Supercenter": "https://www.walmart.com/store/331-sulphur-la",
+        "Tractor Supply": "https://www.tractorsupply.com/tsc/store_Sulphur-LA-70665_2034"
+      },
+      "local_facts": [
+        {
+          "fact": "Hurricane Laura struck Cameron Parish on Aug 27, 2020 as a Category 4 storm with 150 mph sustained winds; Hurricane Delta made landfall in Louisiana Oct 9, 2020 as a strong Category 2.",
+          "source": "https://www.doa.la.gov/media/rqalp3eo/2020-21-storms-apa-2-2-24-23.pdf"
+        },
+        {
+          "fact": "In the 2020 storms, Calcasieu Parish sustained 59% of all properties damaged and 62% of all major/severe-damaged properties in Louisiana's declared parishes (LA Office of Community Development).",
+          "source": "https://www.doa.la.gov/media/rqalp3eo/2020-21-storms-apa-2-2-24-23.pdf"
+        }
+      ],
+      "notes": "Parish basis: CPSB operates Sulphur High (cpsb.org). Highways not verified from a cited source. No Home Depot in HD's LA directory for Sulphur."
+    },
+    {
+      "name": "Westlake",
+      "state": "LA",
+      "county_or_parish": "Calcasieu Parish",
+      "county_or_parish_source": "https://www.cpsb.org/our-district",
+      "population_2020": 4781,
+      "population_source": "2020 Census P.L. 94-171 Redistricting Data, Table P1 (P1_001N total population), Westlake city, Louisiana (place 2280815); Census Data API https://api.census.gov/data/2020/dec/pl?get=group(P1)&ucgid=pseudo(0400000US22$1600000)",
+      "school_districts": [
+        {
+          "name": "Calcasieu Parish School Board",
+          "source": "https://www.cpsb.org/our-district"
+        }
+      ],
+      "highways": [],
+      "parks_dept": {
+        "name": "",
+        "url": ""
+      },
+      "retailers_verified": {},
+      "local_facts": [
+        {
+          "fact": "Hurricane Laura struck Cameron Parish on Aug 27, 2020 as a Category 4 storm with 150 mph sustained winds; Hurricane Delta made landfall in Louisiana Oct 9, 2020 as a strong Category 2.",
+          "source": "https://www.doa.la.gov/media/rqalp3eo/2020-21-storms-apa-2-2-24-23.pdf"
+        },
+        {
+          "fact": "In the 2020 storms, Calcasieu Parish sustained 59% of all properties damaged and 62% of all major/severe-damaged properties in Louisiana's declared parishes (LA Office of Community Development).",
+          "source": "https://www.doa.la.gov/media/rqalp3eo/2020-21-storms-apa-2-2-24-23.pdf"
+        }
+      ],
+      "notes": "Parish basis: CPSB operates Westlake High (cpsb.org). No in-city stores verified for listed retailers (Walmart LA directory has no Westlake listing). Highways and parks dept not verified."
+    },
+    {
+      "name": "Moss Bluff",
+      "state": "LA",
+      "county_or_parish": "Calcasieu Parish",
+      "county_or_parish_source": "https://www.cpsb.org/our-district",
+      "population_2020": 12522,
+      "population_source": "2020 Census P.L. 94-171 Redistricting Data, Table P1 (P1_001N total population), Moss Bluff CDP, Louisiana (place 2252425) - unincorporated census-designated place; Census Data API https://api.census.gov/data/2020/dec/pl?get=group(P1)&ucgid=pseudo(0400000US22$1600000)",
+      "school_districts": [
+        {
+          "name": "Calcasieu Parish School Board",
+          "source": "https://www.cpsb.org/our-district"
+        }
+      ],
+      "highways": [],
+      "parks_dept": {
+        "name": "Community Center and Playground District #4 of Ward 1 ('Moss Bluff Rec'), 1180 Don Manuel Blvd",
+        "url": "https://mossbluffrec.com"
+      },
+      "retailers_verified": {
+        "Walmart (Neighborhood Market, not a Supercenter)": "https://www.walmart.com/store/6590-lake-charles-la (260 Sam Houston Jones Pkwy, Lake Charles 70611 mailing address)"
+      },
+      "local_facts": [
+        {
+          "fact": "Hurricane Laura struck Cameron Parish on Aug 27, 2020 as a Category 4 storm with 150 mph sustained winds; Hurricane Delta made landfall in Louisiana Oct 9, 2020 as a strong Category 2.",
+          "source": "https://www.doa.la.gov/media/rqalp3eo/2020-21-storms-apa-2-2-24-23.pdf"
+        },
+        {
+          "fact": "In the 2020 storms, Calcasieu Parish sustained 59% of all properties damaged and 62% of all major/severe-damaged properties in Louisiana's declared parishes (LA Office of Community Development).",
+          "source": "https://www.doa.la.gov/media/rqalp3eo/2020-21-storms-apa-2-2-24-23.pdf"
+        }
+      ],
+      "notes": "Moss Bluff is unincorporated (CDP), so no city government. Stores here use Lake Charles 70611 mailing addresses; Tractor Supply #1188 (Lake Charles 70611) may be in the Moss Bluff area - not verified. No Walmart Supercenter verified."
+    },
+    {
+      "name": "DeRidder",
+      "state": "LA",
+      "county_or_parish": "Beauregard Parish",
+      "county_or_parish_source": "https://www.cityofderidder.org/771/Economic-Development",
+      "population_2020": 9852,
+      "population_source": "2020 Census P.L. 94-171 Redistricting Data, Table P1 (P1_001N total population), DeRidder city, Louisiana (place 2220610); Census Data API https://api.census.gov/data/2020/dec/pl?get=group(P1)&ucgid=pseudo(0400000US22$1600000)",
+      "school_districts": [
+        {
+          "name": "Beauregard Parish School Board (LDOE directory lists system 'Beauregard', www.beau.k12.la.us)",
+          "source": "https://doe.louisiana.gov/docs/default-source/directories/district-directory.pdf?sfvrsn=20"
+        }
+      ],
+      "highways": [],
+      "parks_dept": {
+        "name": "DeRidder Parks and Recreation",
+        "url": "https://www.cityofderidder.org/m/calendar?startDate=2023-02-18&endDate=2023-02-18&cat=24"
+      },
+      "retailers_verified": {
+        "Walmart Supercenter": "https://www.walmart.com/store/505-deridder-la",
+        "Tractor Supply": "https://www.tractorsupply.com/tsc/store_Deridder-LA-70634_1165"
+      },
+      "local_facts": [
+        {
+          "fact": "After Hurricane Laura (2020), Beauregard Parish reported 100 percent power outages and compromised water and sewer systems; its damage levels were second only to Calcasieu.",
+          "source": "https://www.doa.la.gov/media/rqalp3eo/2020-21-storms-apa-2-2-24-23.pdf"
+        }
+      ],
+      "notes": "Parish basis: City of DeRidder economic development page describes Beauregard Parish (https://www.cityofderidder.org/771/Economic-Development). LDOE directory is the 2017-18 edition. Highways not verified."
+    },
+    {
+      "name": "Jennings",
+      "state": "LA",
+      "county_or_parish": "Jefferson Davis Parish",
+      "county_or_parish_source": "https://www.cityofjennings.com/mayors-office/",
+      "population_2020": 9837,
+      "population_source": "2020 Census P.L. 94-171 Redistricting Data, Table P1 (P1_001N total population), Jennings city, Louisiana (place 2238355); Census Data API https://api.census.gov/data/2020/dec/pl?get=group(P1)&ucgid=pseudo(0400000US22$1600000)",
+      "school_districts": [
+        {
+          "name": "Jefferson Davis Parish School Board (LDOE directory lists system 'Jefferson Davis', www.jeffersondavis.org)",
+          "source": "https://doe.louisiana.gov/docs/default-source/directories/district-directory.pdf?sfvrsn=20"
+        }
+      ],
+      "highways": [],
+      "parks_dept": {
+        "name": "City of Jennings Parks & Recreation, 1206 E. Academy Ave",
+        "url": "https://www.cityofjennings.com/parks-recreation-2/"
+      },
+      "retailers_verified": {
+        "Walmart Supercenter": "https://www.walmart.com/store/386-jennings-la",
+        "Tractor Supply": "https://www.tractorsupply.com/tsc/store_Jennings-LA-70546_2297"
+      },
+      "local_facts": [
+        {
+          "fact": "Jefferson Davis Parish is part of the Lake Charles MSA under OMB Bulletin 23-01 and is listed among the parishes in the 2020-21 federal storm declarations addressed by Louisiana's CDBG-DR action plan.",
+          "source": "https://www.doa.la.gov/media/rqalp3eo/2020-21-storms-apa-2-2-24-23.pdf"
+        }
+      ],
+      "notes": "Jennings is the seat of Jefferson Davis Parish (city of Jennings). Highways not verified from a cited source. LDOE directory is the 2017-18 edition."
+    }
+  ]
+}

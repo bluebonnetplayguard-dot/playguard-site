@@ -1,10 +1,10 @@
 # robots.txt for https://playguardpros.com
-# Allows search engines and AI search/assistant crawlers, and points them to the sitemap.
+# Search engines and AI search/assistant crawlers are welcome.
 
 User-agent: *
 Allow: /
+Disallow: /_src/
 
-# AI search and assistant crawlers (named so there is no doubt they are welcome)
 User-agent: OAI-SearchBot
 Allow: /
 
