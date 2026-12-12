@@ -1,0 +1,6 @@
+exclude:
+  - CLAUDE.md
+  - README.md
+  - EXPORT-MANIFEST.md
+  - .env.example
+  - .gitignore

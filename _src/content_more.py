@@ -147,7 +147,7 @@ def projects():
 # ---------------- CONTACT ----------------
 def lead_form(kind, subject, fields, submit, fid):
     f = "".join(fields)
-    return (f'<form class="form" id="{fid}" data-lead="{kind}" data-subject="{subject}" data-mailto="{EMAIL}" data-tel="{TEL}" data-tel-display="{TELD}" data-endpoint="{CFG.get("form_endpoint","")}">{f}'
+    return (f'<form class="form" id="{fid}" data-lead="{kind}" data-subject="{subject}" data-mailto="{CFG.get("email_inspections", EMAIL) if kind in ("inspection","legal") else CFG.get("email_sales", EMAIL)}" data-tel="{TEL}" data-tel-display="{TELD}" data-endpoint="{CFG.get("form_endpoint","")}">{f}'
             '<div class="hp" aria-hidden="true"><label>Leave blank<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>'
             f'<div class="actions"><button class="btn btn-navy" type="submit">{submit}{icon("arrow")}</button><span class="small muted">Or call {TELD}</span></div>'
             '<div class="form-msg" role="status" aria-live="polite"></div><p class="fine">We use your details only to respond. See our <a href="/privacy/">privacy notice</a>.</p></form>')
@@ -194,7 +194,7 @@ CATS = [("playground", "slide", "Playground (commercial)"), ("playset", "playset
 
 def quote():
     cats = "".join(f'<label><input type="radio" name="Category" value="{v}" {"required" if n==0 else ""}>{icon(i)}{t}</label>' for n, (v, i, t) in enumerate(CATS))
-    wiz = f"""<form class="wizard form" style="display:block" data-wizard data-lead="quote" data-subject="Installation quote request" data-mailto="{EMAIL}" data-tel="{TEL}" data-tel-display="{TELD}" data-endpoint="{CFG.get('form_endpoint','')}" id="quote-form">
+    wiz = f"""<form class="wizard form" style="display:block" data-wizard data-lead="quote" data-subject="Installation quote request" data-mailto="{CFG.get('email_sales', EMAIL)}" data-tel="{TEL}" data-tel-display="{TELD}" data-endpoint="{CFG.get('form_endpoint','')}" id="quote-form">
 <ol class="wiz-steps"><li>1. What</li><li>2. The item</li><li>3. Where</li><li>4. The site</li><li>5. Contact</li></ol>
 <div class="wiz-body">
 <div class="wiz-pane"><h2 style="font-size:1.5rem">What do you need installed?</h2><div class="choice-grid">{cats}</div></div>

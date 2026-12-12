@@ -155,7 +155,7 @@ def main():
              + [content_more.resources_hub()] + content_more.ARTICLES
              + [content_more.standards_faq(), content_more.about(), content_more.credentials(), content_more.projects(), content_more.contact(), content_more.quote(), content_more.payments(), content_more.privacy(), content_more.notfound()])
     # clean previous build output (keep source, git and media)
-    keep = {".git", ".gitattributes", "_src", "CNAME", "assets", ".nojekyll", "README.md"}
+    keep = {".git", ".gitattributes", "_src", "CNAME", "assets", "README.md", "CLAUDE.md", "_config.yml", ".gitignore", ".env.example", "EXPORT-MANIFEST.md"}
     for n in os.listdir(OUT):
         if n in keep: continue
         fp = os.path.join(OUT, n)

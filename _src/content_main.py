@@ -186,7 +186,7 @@ def services_hub():
 
 # ---------------- COMMERCIAL ----------------
 def commercial_form():
-    return f"""<form class="form" data-lead="commercial" data-subject="Commercial project inquiry" data-mailto="{EMAIL}" data-tel="{TEL}" data-tel-display="{TELD}" data-endpoint="{CFG.get('form_endpoint','')}" id="inquiry-form">
+    return f"""<form class="form" data-lead="commercial" data-subject="Commercial project inquiry" data-mailto="{CFG.get('email_sales', EMAIL)}" data-tel="{TEL}" data-tel-display="{TELD}" data-endpoint="{CFG.get('form_endpoint','')}" id="inquiry-form">
 <div class="full"><label>I'd like to</label><div class="choice-grid">
 {"".join(f'<label><input type="radio" name="Request" value="{v}" {"required" if n==0 else ""}>{icon(i)}{v}</label>' for n,(i,v) in enumerate([("doc","Invite you to bid"),("hardhat","Get subcontractor pricing"),("clipboard","Request qualifications"),("building","Request an installation proposal"),("handshake","Discuss a manufacturer partnership"),("cityhall","Vendor registration")]))}</div></div>
 <div><label for="c-name">Name</label><input id="c-name" name="Name" required autocomplete="name"><p class="err">Please enter your name.</p></div>
