@@ -9,7 +9,7 @@
 
 ## P0: TexasPlaygroundSafety.com accessibility
 - Verified: HTTPS answers with a valid certificate, but the domain only redirects to Porkbun's parking page (robots.txt redirects off-site). There is no site deployed, so nothing to "restore". Hosting is not DigitalOcean.
-- Fix ready: 12-page site in the TexasPlaygroundSafety ZIP. Publishing needs a GitHub repo, the owner's yes, and Porkbun DNS (4 GitHub Pages A records 185.199.108-111.153 + www CNAME to <account>.github.io).
+- Update 2026-12-12: the official build is the Cloudflare Worker version (22 pages, live on the workers.dev preview). To publish it, point the domain's nameservers at Cloudflare (the zone already exists and is pending), with the owner's approval. The 12-page GitHub Pages ZIP is superseded; do not publish it.
 - Status: BLOCKED (owner approval + repo).
 
 ## P1: construction company email
