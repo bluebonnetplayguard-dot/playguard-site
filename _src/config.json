@@ -5,8 +5,14 @@
   "owner_name": "Brennan Brooks",
   "tagline": "Safety. Confidence. Trust.",
   "founded": "2026-01-13",
-  "phone_display": "346-291-7280",
-  "phone_e164": "+13462917280",
+  "_contact_note": "Business phone lives ONLY in businessContact below. Every page, button, schema, form, llms.txt and /assets/business-contact.js read it from here.",
+  "businessContact": {
+    "phone": "+13469131275",
+    "displayPhone": "(346) 913-1275",
+    "callLink": "tel:+13469131275",
+    "textLink": "sms:+13469131275"
+  },
+  "sms_greeting": "Hi Bluebonnet PlayGuard, I'd like a quote for: ",
   "email": "info@texasplaygroundsafety.com",
   "street": "410 Chestnut Business Park Dr",
   "suite": "Unit A",

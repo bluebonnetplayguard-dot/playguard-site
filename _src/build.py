@@ -63,29 +63,30 @@ def header(path):
         else: drawer.append(f'<details><summary>{label}</summary>' + "".join(f'<a href="{h}">{t}</a>' for h, i, t, x in items) + '</details>')
     drawer.append('<a class="dl" href="/contact/">Contact</a>')
     return f"""<a class="skip" href="#main">Skip to main content</a>
-<div class="topbar"><div class="wrap"><span>CPSI-led playground installation &amp; safety · Greater Houston · Southeast Texas · Southwest Louisiana</span><span class="tb-right"><a href="mailto:{EMAIL}">{EMAIL}</a><a href="tel:{TEL}">{TELD}</a></span></div></div>
+<div class="topbar"><div class="wrap"><span>CPSI-led playground installation &amp; safety · Greater Houston · Southeast Texas · Southwest Louisiana</span><span class="tb-right"><a href="mailto:{EMAIL}">{EMAIL}</a><a href="{sms()}">Text {TELD}</a><a href="{CALL}">Call</a></span></div></div>
 <header class="hdr"><div class="wrap">
 <a class="brand" href="/" aria-label="{BRAND} home"><img src="/assets/logo-mark.png" alt="" width="46" height="46"><span><b>BLUEBONNET PLAYGUARD</b><small>{CFG['tagline']}</small></span></a>
 <nav class="nav" aria-label="Main"><ul>{"".join(lis)}</ul></nav>
 <a class="btn btn-quote" href="/instant-quote/">Get a quote{icon("arrow")}</a>
-<a class="hdr-call" href="tel:{TEL}" aria-label="Call {TELD}">{icon("phone")}</a>
+<a class="hdr-call hdr-text" href="{sms()}" aria-label="Text {TELD}">{icon("chat")}</a>
+<a class="hdr-call" href="{CALL}" aria-label="Call {TELD}">{icon("phone")}</a>
 <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">{icon("menu")}</button>
 </div></header>
 <div class="drawer" id="drawer" inert><div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Menu">
 <div class="drawer-head"><a class="brand" href="/"><img src="/assets/logo-mark.png" alt="" width="40" height="40"><span><b>BLUEBONNET PLAYGUARD</b></span></a><button class="burger drawer-close" style="display:grid" aria-label="Close menu">{icon("close")}</button></div>
-{"".join(drawer)}<a class="btn" href="/instant-quote/">Get a quote{icon("arrow")}</a><a class="btn btn-ghost" href="tel:{TEL}" style="margin-top:10px">Call {TELD}</a></div></div>"""
+{"".join(drawer)}<a class="btn" href="{sms()}">{icon("chat")}Text {TELD}</a><a class="btn btn-ghost" href="{CALL}" style="margin-top:10px">Call {TELD}</a><a class="btn btn-ghost" href="/instant-quote/" style="margin-top:10px">Get a quote{icon("arrow")}</a></div></div>"""
 
 def footer():
     col = lambda title, items: f'<div><h4>{title}</h4><ul>' + "".join(f'<li><a href="{h}">{t}</a></li>' for h, t in items) + "</ul></div>"
     return f"""<footer class="foot"><div class="wrap"><div class="foot-grid">
 <div><a class="brand" href="/"><img src="/assets/logo-mark.png" alt="" width="46" height="46"><span><b>BLUEBONNET PLAYGUARD</b><small>{CFG['tagline']}</small></span></a>
-<p class="nap"><b style="color:#fff">{NAME}</b><br>{CFG['street']}, {CFG['suite']}<br>{CFG['city']}, {CFG['state']} {CFG['zip']}<br><a href="tel:{TEL}">{TELD}</a><br><a href="mailto:{EMAIL}">{EMAIL}</a><br>{CFG['hours_text']}</p>
+<p class="nap"><b style="color:#fff">{NAME}</b><br>{CFG['street']}, {CFG['suite']}<br>{CFG['city']}, {CFG['state']} {CFG['zip']}<br><a href="{sms()}">Text</a> or <a href="{CALL}">call {TELD}</a><br><a href="mailto:{EMAIL}">{EMAIL}</a><br>{CFG['hours_text']}</p>
 {f'<p><a href="{CFG["facebook_url"]}" rel="noopener">Facebook</a></p>' if CFG.get("facebook_url") else ""}</div>
 {col("Playgrounds", [("/services/playground-installation/","Playground installation"),("/services/playground-inspections/","Safety inspections"),("/services/hic-impact-testing/","HIC impact testing"),("/services/playground-surfacing/","Surfacing"),("/services/playground-repairs/","Repairs and removal"),("/services/expert-witness/","Litigation support"),("/commercial/","Commercial and contractors")])}
 {col("Assembly", [("/services/playset-assembly/","Playsets and swing sets"),("/services/gazebo-assembly/","Gazebos and pergolas"),("/services/shed-assembly/","Sheds"),("/services/basketball-goal-installation/","Basketball goals"),("/services/trampoline-assembly/","Trampolines"),("/services/fitness-equipment-assembly/","Fitness equipment"),("/services/furniture-assembly/","Furniture")])}
 {col("Company", [("/about/","About"),("/credentials/","Credentials"),("/projects/","Project gallery"),("/service-areas/","Service areas"),("/resources/","Resources"),("/partners/","Partnerships"),("/contact/","Contact"),("/instant-quote/","Request a quote"),("/payments/","Make a payment")])}
 </div><div class="foot-bottom"><span>© 2026 {NAME}. Independent installer: not affiliated with any retailer or manufacturer named on this site unless stated.</span><span><a href="/privacy/">Privacy and accessibility</a> · <a href="/sitemap.xml">Sitemap</a></span></div></div></footer>
-<div class="mobile-cta"><a class="btn btn-navy" href="tel:{TEL}">{icon("phone")}Call</a><a class="btn" href="/instant-quote/">Get a quote</a></div>"""
+<div class="mobile-cta" role="navigation" aria-label="Quick contact"><a class="btn" href="{sms()}">{icon("chat")}Text</a><a class="btn btn-navy" href="{CALL}">{icon("phone")}Call</a><a class="btn btn-navy" href="/instant-quote/">Quote</a></div>"""
 
 def phero(p):
     crumbs = p.get("crumbs") or []
@@ -93,7 +94,7 @@ def phero(p):
         (f'<li><a href="{h}">{esc(n)}</a></li>' if i < len(crumbs) - 1 else f'<li aria-current="page">{esc(n)}</li>') for i, (h, n) in enumerate(crumbs)) + "</ol></nav>") if crumbs else ""
     cta = p.get("hero_cta")
     btns = ""
-    if cta: btns = f'<div class="btn-row">{btn(cta[0], cta[1])}{btn("tel:"+TEL, "Call "+TELD, "btn-ghost on-dark", "phone")}</div>'
+    if cta: btns = f'<div class="btn-row">{btn(cta[0], cta[1])}{btn(sms(), "Text us", "btn-ghost on-dark", "chat")}{btn(CALL, "Call "+TELD, "btn-ghost on-dark", "phone")}</div>'
     lead = f'<p class="lead">{p["lead"]}</p>' if p.get("lead") else ""
     return f'<section class="phero blueprint"><div class="hero-glow" style="opacity:.6"></div><div class="wrap"><div>{cr}<h1>{p["h1"]}</h1>{lead}{btns}</div><div class="phero-art">{page_art(p.get("art","build"))}</div></div></section>'
 
@@ -161,6 +162,10 @@ def main():
         fp = os.path.join(OUT, n)
         shutil.rmtree(fp) if os.path.isdir(fp) else os.remove(fp)
     os.makedirs(os.path.join(OUT, "assets", "fonts"), exist_ok=True)
+    # One shared contact setting for any script on the site (same values as config.json businessContact)
+    open(os.path.join(OUT, "assets", "business-contact.js"), "w").write(
+        "/* Generated from _src/config.json businessContact. Edit there, not here. */\n"
+        "window.businessContact = " + json.dumps(BC, indent=2) + ";\n")
     for f in ("site.css", "site.js"): shutil.copy(os.path.join(HERE, "static", f), os.path.join(OUT, "assets", f))
     for f in os.listdir(os.path.join(HERE, "static", "fonts")): shutil.copy(os.path.join(HERE, "static", "fonts", f), os.path.join(OUT, "assets", "fonts", f))
     paths = set()
@@ -183,7 +188,7 @@ def main():
     open(os.path.join(OUT, "robots.txt"), "w").write(rb)
     # llms.txt
     ll = [f"# {NAME}", "", f"> Playground installation and safety company in Tomball, Texas, serving Greater Houston, Southeast Texas (Beaumont, Port Arthur, Orange, Lumberton) and Southwest Louisiana (Lake Charles, Sulphur, Moss Bluff, DeRidder, Jennings). Owner Brennan Brooks is a Certified Playground Safety Inspector (CPSI) listed on the NRPA national CPSI registry. Services: commercial and residential playground installation, CPSI playground safety inspections and audits, ASTM F1292 surfacing impact testing (HIC and g-max, ASTM F3313 field method), playground surfacing, repairs and removal, ADA play-area reviews, playground litigation support, and independent assembly and installation of playsets, gazebos, pergolas, sheds, basketball goals, trampolines, fitness equipment and furniture bought from any retailer. BBB Accredited. Independent installer: not affiliated with any retailer or manufacturer.", "",
-          f"Contact: {TELD} · {EMAIL} · {ADDR} · {CFG['hours_text']}", "", "## Pages"]
+          f"Contact: text or call {TELD} ({CALL}, {TEXT}) · {EMAIL} · {ADDR} · {CFG['hours_text']}", "", "## Pages"]
     for p in pages:
         if p.get("noindex"): continue
         ll.append(f"- [{p.get('h1') or p['title']}]({SITE}{p['path']}): {p['desc']}")

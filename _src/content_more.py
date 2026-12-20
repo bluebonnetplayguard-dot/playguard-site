@@ -149,7 +149,7 @@ def lead_form(kind, subject, fields, submit, fid):
     f = "".join(fields)
     return (f'<form class="form" id="{fid}" data-lead="{kind}" data-subject="{subject}" data-mailto="{CFG.get("email_inspections", EMAIL) if kind in ("inspection","legal") else CFG.get("email_sales", EMAIL)}" data-tel="{TEL}" data-tel-display="{TELD}" data-endpoint="{CFG.get("form_endpoint","")}">{f}'
             '<div class="hp" aria-hidden="true"><label>Leave blank<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>'
-            f'<div class="actions"><button class="btn btn-navy" type="submit">{submit}{icon("arrow")}</button><span class="small muted">Or call {TELD}</span></div>'
+            f'<div class="actions"><button class="btn btn-navy" type="submit">{submit}{icon("arrow")}</button><span class="small muted">Or <a href="{sms()}">text</a> or <a href="{CALL}">call</a> {TELD}</span></div>'
             '<div class="form-msg" role="status" aria-live="polite"></div><p class="fine">We use your details only to respond. See our <a href="/privacy/">privacy notice</a>.</p></form>')
 
 _N = 0
@@ -179,12 +179,12 @@ def contact():
     body = f"""<section class="sec"><div class="wrap cols"><div>
 <div id="inquiry"><span class="eyebrow">Inspections, installations and general</span><h2>Send us a request</h2><p class="muted">Homeowners looking for a price on assembly: the <a href="/instant-quote/">quote request</a> is faster. Commercial bids: use the <a href="/commercial/#inquiry">commercial inquiry</a>.</p>{insp}</div>
 <div id="legal" style="margin-top:64px"><span class="eyebrow">Attorneys and insurers</span><h2>Request a conflict check</h2><p class="muted">Please send only the information below. Don't include case facts, medical details or documents until we've cleared conflicts and you've retained us.</p>{legal}</div>
-</div><aside class="aside"><div class="box navy"><h3>Reach us directly</h3><a class="phone" href="tel:{TEL}">{TELD}</a><p class="small"><a href="mailto:{EMAIL}">{EMAIL}</a></p><p class="small">{ADDR}</p><p class="small">{CFG['hours_text']}</p></div>
+</div><aside class="aside"><div class="box navy"><h3>Reach us directly</h3><a class="phone" href="{CALL}">{TELD}</a><p>{btn(sms(), "Text us", "", "chat")}</p><p class="small"><a href="mailto:{EMAIL}">{EMAIL}</a></p><p class="small">{ADDR}</p><p class="small">{CFG['hours_text']}</p></div>
 <div class="box"><h3>How forms work</h3><p class="small">When you press send, your email program opens with the request filled in. Press send there to reach us. If nothing opens, call or email us directly.</p></div></aside></div></section>"""
     return dict(path="/contact/", title="Contact Bluebonnet PlayGuard | Playground Installation & Inspections, Tomball TX",
                 desc=f"Contact Bluebonnet PlayGuard: {TELD}, {EMAIL}. Requests for playground installation, CPSI inspections, HIC testing, assembly and attorney conflict checks.",
-                h1="Contact us", lead=f"Call {TELD}, email us, or send a request below. A person reads every message.", art="map",
-                crumbs=[("/", "Home"), ("/contact/", "Contact")], body=body, group="about", hero_cta=(f"tel:{TEL}", f"Call {TELD}"))
+                h1="Contact us", lead=f"Text or call {TELD}, email us, or send a request below. A person reads every message.", art="map",
+                crumbs=[("/", "Home"), ("/contact/", "Contact")], body=body, group="about", hero_cta=(sms(), f"Text {TELD}"))
 
 # ---------------- INSTANT QUOTE ----------------
 CATS = [("playground", "slide", "Playground (commercial)"), ("playset", "playset", "Backyard playset"), ("gazebo", "gazebo", "Gazebo or pergola"),
@@ -220,7 +220,7 @@ def quote():
 <div class="wiz-nav"><button type="button" class="btn btn-ghost" data-prev>Back</button><button type="button" class="btn btn-navy" data-next>Next{icon("arrow")}</button><button type="submit" class="btn" data-submit hidden>Send my quote request{icon("arrow")}</button></div>
 </div></form>"""
     body = f"""<section class="sec cream"><div class="wrap cols"><div id="quote-calculator">{wiz}</div>
-<aside class="aside"><div class="box navy"><h3>Prefer to talk?</h3><a class="phone" href="tel:{TEL}">{TELD}</a><p class="small">{CFG['hours_text']}</p></div>
+<aside class="aside"><div class="box navy"><h3>Prefer to talk?</h3><a class="phone" href="{CALL}">{TELD}</a><p>{btn(sms(), "Text us", "", "chat")}</p><p class="small">{CFG['hours_text']}</p></div>
 <div class="box"><h3>How quotes work</h3>{checks(["A person reviews every request.", "Your quote shows the price, any trip charge for your ZIP and the first open date.", "No charge for the quote."])}</div>
 <div class="box"><h3>Not sure of your area?</h3>{tlink("/service-areas/", "Check your ZIP code")}</div></aside></div></section>"""
     return dict(path="/instant-quote/", title="Request an Installation Quote | Playsets, Playgrounds, Gazebos, Goals & More",
@@ -242,7 +242,7 @@ def payments():
 <p>Before you pay for equipment, parts or accessories, we confirm the item total, shipping and any sales tax that applies to your delivery address in writing. Please don't pay an estimated amount.</p>
 <p><b>Freight Shipping Quote Required — Contact Us for Accurate Delivery Pricing.</b> Most playground systems ship by freight, so we quote delivery for each order.</p></div>
 <div data-reveal="right"><div class="box navy" style="padding:24px;border-radius:12px"><h3>Questions about a payment?</h3>
-<p><a class="phone" href="tel:{TEL}">{TELD}</a></p>
+<p><a class="phone" href="{CALL}">{TELD}</a></p><p>{btn(sms(), "Text us", "", "chat")}</p>
 <p class="small">General: <a href="mailto:{EMAIL}">{EMAIL}</a><br>Equipment sales and installation: <a href="mailto:{sales}">{sales}</a><br>Inspections: <a href="mailto:{insp}">{insp}</a></p>
 <p class="small">{CFG['hours_text']}</p></div></div></div></section>"""
     return dict(path="/payments/", title="Make a Secure Payment | Bluebonnet PlayGuard",
@@ -255,7 +255,7 @@ def privacy():
 <h2>How we use it</h2><p>To answer your request, quote and schedule work, and keep records of jobs we perform. We don't sell your information.</p>
 <h2>Cookies and analytics</h2><p>This site sets no advertising cookies. {"We use Google Analytics to count visits." if CFG.get("ga4_id") else "We don't currently run analytics on this site."}</p>
 <h2>Legal inquiries</h2><p>Attorneys: please send only conflict-check information until we've been retained.</p>
-<h2>Accessibility</h2><p>We aim to meet WCAG 2.2 AA. If anything on this site is hard to use, call {TELD} or email <a href="mailto:{EMAIL}">{EMAIL}</a> and we'll help and fix it.</p>
+<h2>Accessibility</h2><p>We aim to meet WCAG 2.2 AA. If anything on this site is hard to use, text or call {TELD} or email <a href="mailto:{EMAIL}">{EMAIL}</a> and we'll help and fix it.</p>
 <h2>Contact</h2><p>{NAME}, {ADDR}. {TELD}.</p><p class="small muted">Updated {DATE}.</p></div>""")
     return dict(path="/privacy/", title="Privacy & Accessibility | Bluebonnet PlayGuard", desc="Privacy and accessibility notice for playguardpros.com.",
                 h1="Privacy and accessibility", lead="Short version: we use your details only to answer you.", art="doc" if False else "inspect",

@@ -1,12 +1,19 @@
 """Shared helpers: business details, layout pieces, schema."""
 import json, html
+from urllib.parse import quote as _q
 from icons import icon
 
 CFG = json.load(open(__file__.rsplit("/", 1)[0] + "/config.json"))
 SITE = CFG["site_url"].rstrip("/")
 NAME = CFG["business_name"]          # legal name
 BRAND = CFG["short_name"]            # display brand
-TEL = CFG["phone_e164"]; TELD = CFG["phone_display"]; EMAIL = CFG["email"]
+BC = CFG["businessContact"]            # single source for the business phone
+TEL = BC["phone"]; TELD = BC["displayPhone"]; CALL = BC["callLink"]; TEXT = BC["textLink"]; EMAIL = CFG["email"]
+
+def sms(body=None):
+    """Text link with a prefilled message. '?&body=' works on both iPhone and Android."""
+    body = CFG.get("sms_greeting", "") if body is None else body
+    return TEXT + ("?&body=" + _q(body) if body else "")
 ADDR = f'{CFG["street"]}, {CFG["suite"]}, {CFG["city"]}, {CFG["state"]} {CFG["zip"]}'
 
 def esc(s): return html.escape(s, quote=True)
@@ -48,8 +55,8 @@ def section(inner, cls="", id_=None, head=None):
     return f'<section class="sec {cls}"{i}><div class="wrap">{h}{inner}</div></section>'
 
 def aside_box(cta_href="/instant-quote/", cta_text="Request a quote", links=None):
-    s = (f'<div class="box navy"><h3>Talk to us directly</h3><p class="small">Monday to Friday, 8 AM to 5 PM. Leave a message after hours and we\'ll call back.</p>'
-         f'<a class="phone" href="tel:{TEL}">{TELD}</a>{btn(cta_href, cta_text)}</div>')
+    s = (f'<div class="box navy"><h3>Talk to us directly</h3><p class="small">Texting is fastest. Monday to Friday, 8 AM to 5 PM; text or leave a message after hours and we\'ll get back to you.</p>'
+         f'<a class="phone" href="{CALL}">{TELD}</a><div class="btn-row tight">{btn(sms(), "Text for a quote", "", "chat")}{btn(cta_href, cta_text, "btn-ghost on-dark")}</div></div>')
     if links:
         s += '<div class="box"><h3>Related</h3><ul>' + "".join(f'<li><a href="{h}">{esc(t)}</a></li>' for h, t in links) + "</ul></div>"
     s += ('<div class="box"><h3>Led by a certified inspector</h3><p class="small">Owner Brennan Brooks is a Certified Playground Safety Inspector (CPSI) listed on the NRPA national registry.</p>'

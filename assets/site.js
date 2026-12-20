@@ -147,11 +147,11 @@
       track("lead_submit",{form:f.getAttribute("data-lead")});
       function mailto(){ var to=f.getAttribute("data-mailto"); var body=lines.join("\n");
         w.location.href="mailto:"+to+"?subject="+encodeURIComponent(subj+(fd.get("Name")?" from "+fd.get("Name"):""))+"&body="+encodeURIComponent(body);
-        if(msg){msg.className="form-msg show ok";msg.innerHTML="<b>Almost done.</b> Your email program should open with your request filled in. Press <b>Send</b> there to reach us. If nothing opened, call <a href='tel:"+f.getAttribute("data-tel")+"'>"+f.getAttribute("data-tel-display")+"</a> or email <a href='mailto:"+to+"'>"+to+"</a>."}
+        if(msg){msg.className="form-msg show ok";msg.innerHTML="<b>Almost done.</b> Your email program should open with your request filled in. Press <b>Send</b> there to reach us. If nothing opened, text or call <a href='tel:"+f.getAttribute("data-tel")+"'>"+f.getAttribute("data-tel-display")+"</a> or email <a href='mailto:"+to+"'>"+to+"</a>."}
       }
       if(endpoint){
         fetch(endpoint,{method:"POST",body:fd,headers:{Accept:"application/json"}}).then(function(r){
-          if(!r.ok)throw 0; f.reset(); if(msg){msg.className="form-msg show ok";msg.innerHTML="<b>Thank you. Your request is in.</b> We usually reply within one business day. For anything urgent, call "+f.getAttribute("data-tel-display")+"."}
+          if(!r.ok)throw 0; f.reset(); if(msg){msg.className="form-msg show ok";msg.innerHTML="<b>Thank you. Your request is in.</b> We usually reply within one business day. For anything urgent, text or call "+f.getAttribute("data-tel-display")+"."}
         }).catch(mailto);
       } else mailto();
     });

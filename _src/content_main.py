@@ -31,7 +31,7 @@ def final_cta():
     return f"""<section class="sec cta-final dark blueprint"><div class="wrap">
 <span class="eyebrow on-dark">Let's talk about your project</span><h2>Built for play. Installed for safety.</h2>
 <p class="lead">Tell us what you're installing, inspecting or testing. A real person reviews every request, usually within one business day.</p>
-<div class="btn-row">{btn("/instant-quote/", "Request an estimate")}{btn(f"tel:{TEL}", f"Call {TELD}", "btn-ghost on-dark", "phone")}</div>
+<div class="btn-row">{btn(sms(), "Text for a quote", "", "chat")}{btn("/instant-quote/", "Request an estimate", "btn-ghost on-dark")}{btn(CALL, f"Call {TELD}", "btn-ghost on-dark", "phone")}</div>
 <div class="cta-choices">
 <a href="/instant-quote/"><b>Homeowners</b><span>Playsets, gazebos, goals, trampolines and more.</span></a>
 <a href="/commercial/#inquiry"><b>Schools, cities and contractors</b><span>Installations, bids and subcontract pricing.</span></a>
@@ -125,7 +125,7 @@ def home():
 <h1><span class="line"><span>Built for play.</span></span><span class="line"><span>Installed for safety.</span></span></h1>
 <p class="lead">Professional playground installation, CPSI safety inspections, protective surfacing and equipment assembly for families, schools, communities and commercial facilities across Greater Houston, Southeast Texas and Southwest Louisiana.</p>
 <div class="btn-row">{btn("/instant-quote/", "Request a project estimate")}{btn("#services", "Explore our services", "btn-ghost on-dark", "chev")}</div>
-<div class="hero-meta"><span>{icon("clipboard")}<a href="/services/playground-inspections/" style="color:inherit">Schedule a safety inspection</a></span><span>{icon("phone")}<a href="tel:{TEL}" style="color:inherit">Call {TELD}</a></span></div></div>
+<div class="hero-meta"><span>{icon("clipboard")}<a href="/services/playground-inspections/" style="color:inherit">Schedule a safety inspection</a></span><span>{icon("chat")}<a href="{sms()}" style="color:inherit">Text {TELD}</a></span><span>{icon("phone")}<a href="{CALL}" style="color:inherit">Call</a></span></div></div>
 <div class="hero-art">{hero_svg()}</div></div>
 <div class="hero-scroll" aria-hidden="true">Scroll<i></i></div></section>
 <section class="trust" aria-label="Credentials"><div class="wrap"><ul>{trust_html}</ul></div></section>
@@ -202,7 +202,7 @@ def commercial_form():
 <div class="full"><label for="c-scope">Scope of work</label><textarea id="c-scope" name="Scope of work" required placeholder="Equipment, surfacing, demolition, site prep, number of sites..."></textarea><p class="err">Please describe the scope.</p></div>
 <div class="full callout" style="margin:0"><b>Drawings, specs and equipment lists:</b> after you send this form, reply to our email with the files attached, or send them to <a href="mailto:{EMAIL}">{EMAIL}</a>. We don't collect files through the website so your documents stay in your control.</div>
 <div class="hp" aria-hidden="true"><label>Leave blank<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
-<div class="actions"><button class="btn btn-navy" type="submit">Send project inquiry{icon("arrow")}</button><span class="small muted">Or call {TELD}</span></div>
+<div class="actions"><button class="btn btn-navy" type="submit">Send project inquiry{icon("arrow")}</button><span class="small muted">Or <a href="{sms()}">text</a> or <a href="{CALL}">call</a> {TELD}</span></div>
 <div class="form-msg" role="status" aria-live="polite"></div>
 <p class="fine">We use your details only to respond to this inquiry. See our <a href="/privacy/">privacy notice</a>.</p></form>"""
 
